@@ -1,0 +1,1235 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Evelina | Digital Marketing &amp; Creative Specialist</title>
+<meta name="description" content="Evelina’s portfolio of brand development, creative direction, website design and digital marketing.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#F7F2EB">
+<meta name="twitter:card" content="summary">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Evelina | Digital Marketing &amp; Creative Specialist">
+<meta property="og:description" content="Selected brand, web and digital marketing projects by Evelina.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%2313100E'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='18' text-anchor='middle' fill='%23C3A57A'%3EE%3C/text%3E%3C/svg%3E">
+<style>
+@font-face{font-family:"Cormorant Garamond";src:url("fonts/cormorant-regular.woff2") format("woff2");font-style:normal;font-weight:300 700;font-display:swap}
+@font-face{font-family:"Cormorant Garamond";src:url("fonts/cormorant-italic.woff2") format("woff2");font-style:italic;font-weight:300 700;font-display:swap}
+/* Layout: editorial split hero, alternating black and ivory bands, image-led project rows. */
+:root{
+  --ivory:#F7F2EB; --cream:#EFE6DA; --sand:#E2D3C0; --taupe:#A8927B;
+  --champ:#C3A57A; --champ-ink:#7D5F38; --mute:#6B5E52;
+  --espresso:#2A201A; --black:#13100E; --line:#DDD0BF;
+  --on-dark:#EFE7DB; --mute-dark:#B9AB9B; --champ-dark:#D2B88F; --line-dark:#3A322B;
+  --serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;
+  --sans:"Helvetica Neue",Arial,sans-serif;
+  --shadow:rgba(42,32,26,.32);
+  color-scheme:light;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:5rem}
+body{margin:0;background:var(--ivory);color:var(--espresso);font:300 1.0625rem/1.75 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3,h4{font-family:var(--serif);font-weight:500;line-height:1.02;letter-spacing:-.01em;margin:0;text-wrap:balance}
+p{margin:0 0 1em}
+a{color:inherit}
+img{max-width:100%;display:block}
+:focus-visible{outline:2px solid var(--champ-ink);outline-offset:4px}
+.band :focus-visible,.q :focus-visible{outline-color:var(--champ-dark)}
+.wrap{max-width:1200px;margin:0 auto;padding-left:max(1.25rem,env(safe-area-inset-left,0px));padding-right:max(1.25rem,env(safe-area-inset-right,0px))}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:absolute;left:-999px;top:0;background:var(--black);color:var(--on-dark);padding:.6rem 1rem;z-index:50}
+.skip:focus{left:0}
+.eyebrow{font:400 .78rem/1.4 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--champ-ink)}
+.band .eyebrow{color:var(--champ-dark)}
+.rule{display:block;width:3.5rem;height:1px;background:var(--champ);margin:1.75rem 0}
+section{padding-block:clamp(4.5rem,10vw,8rem)}
+h2{font-size:clamp(2.4rem,5.6vw,4.4rem)}
+h2 em,h1 em,.q em{font-style:italic;color:var(--champ-ink)}
+.q em{display:block}
+.band h2 em,.q em{color:var(--champ-dark)}
+.lede{max-width:34rem;color:var(--mute);font-size:1.12rem}
+
+/* header */
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:rgba(247,242,235,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--ivory);z-index:30}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:.25rem 2rem;min-height:4.25rem;padding-block:.35rem}
+.logo{font:600 1.7rem/1 var(--serif);text-decoration:none;letter-spacing:.01em}
+nav{display:flex;flex-wrap:nowrap;align-items:center;gap:clamp(1.25rem,2.8vw,2.5rem)}
+nav a{display:inline-flex;align-items:center;flex:none;white-space:nowrap;font:400 .74rem/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;text-decoration:none;color:var(--mute);padding:.5rem 0;border-bottom:1px solid transparent;transition:color .25s,border-color .25s,background .25s}
+nav a:hover{color:var(--espresso);border-color:var(--champ)}
+nav a.nav-cta{font-size:.62rem;letter-spacing:.2em;border:1px solid var(--champ);padding:.45rem .85rem;margin-left:.5rem;color:var(--champ-ink)}
+nav a.nav-cta:hover{background:var(--espresso);border-color:var(--espresso);color:var(--ivory)}
+@media(max-width:700px){
+  header .wrap{flex-direction:column;align-items:stretch;gap:0;padding-block:.5rem .25rem}
+  .logo{font-size:1.5rem;text-align:center}
+  nav{justify-content:space-between;gap:.5rem;width:100%}
+  nav a{font-size:.62rem;letter-spacing:.12em;padding:.65rem 0}
+  nav a.nav-cta{font-size:.58rem;letter-spacing:.14em;padding:.4rem .6rem;margin-left:0}
+}
+@media(max-width:360px){nav a{font-size:.58rem;letter-spacing:.08em}nav a.nav-cta{padding:.4rem .5rem}}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:.9rem;padding:1rem 1.8rem;background:var(--black);color:var(--ivory);text-decoration:none;font:400 .76rem var(--sans);letter-spacing:.2em;text-transform:uppercase;border:1px solid var(--black);transition:background .3s,color .3s,border-color .3s}
+.btn svg{width:1.3rem;height:.8rem;transition:transform .3s}
+.btn:hover{background:var(--champ-ink);border-color:var(--champ-ink)}
+.btn:hover svg{transform:translateX(5px)}
+.btn.ghost{background:transparent;color:var(--espresso);border-color:var(--espresso)}
+.btn.ghost:hover{background:var(--espresso);color:var(--ivory);border-color:var(--espresso)}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(100deg,var(--ivory) 45%,var(--cream));padding-block:clamp(2.5rem,6vw,4.5rem) 0}
+.hero .wrap{display:grid;gap:2.5rem;align-items:center}
+@media(min-width:900px){.hero .wrap{grid-template-columns:1.05fr .95fr;gap:3rem}}
+.hero-copy{padding-bottom:clamp(1rem,5vw,4rem)}
+.hero h1{font-size:clamp(4.6rem,13vw,9.5rem);font-weight:500;letter-spacing:-.03em;line-height:.9;margin:1.25rem 0 0}
+.tag{font:500 clamp(1.7rem,3.6vw,2.7rem)/1.12 var(--serif);margin:1.75rem 0 0}
+.tag span{display:block}
+.tag span:last-child{font-style:italic;color:var(--champ-ink)}
+.hero .intro{max-width:30rem;color:var(--mute);font-size:1.1rem;margin:0}
+.cta{display:flex;gap:.9rem;flex-wrap:wrap;margin-top:2rem}
+.hero-fig{position:relative;margin:0;align-self:end}
+.hero-fig .frame{position:relative;z-index:1;aspect-ratio:4/5;max-height:46rem;overflow:hidden;background:var(--sand);animation:reveal 1.4s cubic-bezier(.2,.7,.2,1) both .15s}
+.hero-fig img{width:100%;height:100%;object-fit:cover;object-position:52% 18%;animation:settle 2.4s cubic-bezier(.2,.7,.2,1) both .15s}
+.hero-fig::before{content:"";position:absolute;inset:1.4rem -1.4rem -1.4rem 1.4rem;border:1px solid var(--champ);z-index:0;pointer-events:none}
+.vert{display:none}
+@media(min-width:900px){.vert{display:block;position:absolute;right:-3.2rem;top:12%;writing-mode:vertical-rl;font:400 .7rem var(--sans);letter-spacing:.3em;text-transform:uppercase;color:var(--mute)}}
+@media(max-width:899px){.hero-fig::before{inset:.9rem -.5rem -.9rem .9rem}.hero-fig{margin-right:.5rem;margin-bottom:1rem}}
+.fade>*{animation:rise 1s cubic-bezier(.2,.7,.2,1) both}
+.fade>:nth-child(2){animation-delay:.12s}.fade>:nth-child(3){animation-delay:.24s}.fade>:nth-child(4){animation-delay:.36s}.fade>:nth-child(5){animation-delay:.48s}.fade>:nth-child(6){animation-delay:.6s}
+@keyframes rise{from{opacity:0;transform:translateY(1.2rem)}to{opacity:1;transform:none}}
+@keyframes reveal{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0)}}
+@keyframes settle{from{transform:scale(1.12)}to{transform:scale(1)}}
+
+/* three panels */
+.panels{display:grid}
+@media(min-width:820px){.panels{grid-template-columns:1fr 1fr 1fr}}
+.panel{padding:clamp(2.5rem,5vw,4rem) clamp(1.5rem,3.5vw,3rem);min-height:18rem;display:flex;flex-direction:column;gap:.9rem}
+.panel.dk{background:var(--black);color:var(--on-dark)}
+.panel.lt{background:var(--cream)}
+.panel svg{width:2.6rem;height:2.6rem;fill:none;stroke:var(--champ);stroke-width:1.1;stroke-linecap:round;stroke-linejoin:round;margin-bottom:auto}
+.panel h3{font-size:1.9rem;letter-spacing:.01em}
+.panel p{margin:0;font-size:1rem;opacity:.85;max-width:20rem}
+.panel.dk p{color:var(--mute-dark);opacity:1}
+.panel.lt p{color:var(--mute);opacity:1}
+
+/* about */
+.about{display:grid;gap:2.5rem 6rem}
+@media(min-width:900px){.about{grid-template-columns:1fr 1.35fr}}
+.about .big{font:500 clamp(1.6rem,3vw,2.3rem)/1.25 var(--serif);margin-bottom:1.5rem}
+.about p{max-width:38rem}
+.now{list-style:none;margin:2.25rem 0 0;padding:0;display:grid}
+.now li{display:grid;grid-template-columns:7.5rem 1fr;gap:1rem;padding:1rem 0;border-top:1px solid var(--line)}
+.now li:last-child{border-bottom:1px solid var(--line)}
+.now b{font:400 .74rem var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--champ-ink);padding-top:.25rem}
+
+/* quote band */
+.q{background:var(--black);color:var(--on-dark);padding-block:clamp(3.5rem,8vw,6rem)}
+.q .wrap{display:grid;gap:2rem 4rem;align-items:center}
+@media(min-width:820px){.q .wrap{grid-template-columns:2fr 1fr}}
+.q blockquote{margin:0;max-width:24em;font:italic 500 clamp(1.9rem,4vw,3.1rem)/1.18 var(--serif);letter-spacing:0;word-spacing:-.06em;text-align:left;text-wrap:pretty;font-kerning:normal}
+.q .seal{justify-self:start}
+@media(min-width:820px){.q .seal{justify-self:end}}
+.seal{width:9.5rem;height:9.5rem}
+.seal text{font:500 8.6px var(--sans);letter-spacing:.32em;fill:var(--champ-dark);text-transform:uppercase}
+.seal circle{fill:none;stroke:var(--champ);stroke-width:.7}
+.seal .m{font:italic 500 15px var(--serif);letter-spacing:0;text-transform:none;fill:var(--on-dark)}
+
+/* skills */
+#skills{background:var(--cream)}
+.skills{display:grid;gap:3rem;margin-top:3rem}
+@media(min-width:900px){.skills{grid-template-columns:1.4fr 1fr;gap:5rem}}
+.grp h3{font-size:1.9rem;margin-bottom:.3rem}
+.grp>p{color:var(--mute);margin-bottom:1.2rem}
+.row{display:flex;justify-content:space-between;gap:1rem 2rem;border-top:1px solid var(--line);padding:1.15rem 0;transition:padding-left .3s}
+.grp.done .row:hover{padding-left:.7rem}
+.row h4{font:500 1.55rem/1.1 var(--serif);margin:0 0 .3rem}
+.row p{margin:0;color:var(--mute);font-size:.98rem}
+.row>div:first-child{min-width:0}
+.tags{display:flex;gap:.4rem;flex-wrap:wrap;justify-content:flex-start;align-content:flex-start;flex:0 0 11.5rem}
+@media(max-width:560px){.row{flex-wrap:wrap}.tags{flex:1 1 100%;margin-top:.5rem}}
+.tags a,.tags span{font:400 .7rem var(--sans);letter-spacing:.14em;text-transform:uppercase;padding:.25rem .65rem;border:1px solid var(--champ);color:var(--champ-ink);text-decoration:none;white-space:nowrap;transition:background .25s,color .25s}
+.tags a:hover{background:var(--champ-ink);color:var(--ivory);border-color:var(--champ-ink)}
+.grp.learn{border:1px dashed var(--taupe);padding:clamp(1.5rem,3vw,2.25rem);align-self:start;background:rgba(247,242,235,.55)}
+.grp.learn .row:first-of-type{border-top:0}
+
+/* ZURÉA case study */
+.vis.zurea-cover{aspect-ratio:16/9;background:var(--cream)}
+.zurea-cover.zurea-card{aspect-ratio:5/4}
+.zurea-cover img{width:100%;height:100%;object-fit:cover;object-position:center}
+.zurea-live{margin:-1.35rem 0 2rem}
+.zurea-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem .85rem;margin-top:1.25rem}
+.zurea-gallery figure{margin:0;min-width:0}
+.zurea-gallery img{width:100%;aspect-ratio:1;object-fit:contain;background:var(--cream)}
+.zurea-gallery figcaption{font-size:.86rem;line-height:1.45;margin-top:.45rem}
+.zurea-identity figure:first-child{grid-column:1/-1}
+.zurea-identity img{aspect-ratio:4/3;object-fit:cover}
+.zurea-identity figure:first-child img{aspect-ratio:2;object-fit:contain}
+@media(min-width:560px){.zurea-gallery:not(.zurea-identity){grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:1080px){.zurea-gallery:not(.zurea-identity){grid-template-columns:repeat(4,minmax(0,1fr))}}
+/* projects */
+.list{display:grid;gap:clamp(4rem,9vw,7rem);margin-top:3.5rem}
+.proj{position:relative;display:grid;gap:1.75rem 4rem;align-items:center}
+@media(min-width:900px){.proj{grid-template-columns:1.25fr 1fr}.proj:nth-child(even){grid-template-columns:1fr 1.25fr}.proj:nth-child(even) .vis{order:2}}
+.info h3{font-size:clamp(2.2rem,4.2vw,3.4rem)}
+.info h3 a{text-decoration:none}
+.info h3 a::after{content:"";position:absolute;inset:0}
+.info h3 a:focus-visible{outline:none}
+.proj:focus-within .vis{outline:2px solid var(--champ-ink);outline-offset:6px}
+.featured .proj:focus-within .vis{outline-color:var(--champ-dark)}
+.info .sub{font:italic 500 1.35rem var(--serif);color:var(--mute);margin:.7rem 0 1.2rem}
+.badge{display:inline-block;font:400 .72rem var(--sans);letter-spacing:.2em;text-transform:uppercase;padding:.3rem .8rem;border:1px solid var(--taupe);color:var(--mute);margin-bottom:1.3rem}
+.chips{display:flex;gap:.45rem;flex-wrap:wrap;margin:1.1rem 0 1.6rem;padding:0;list-style:none}
+.chips li{font:400 .76rem var(--sans);letter-spacing:.1em;border-bottom:1px solid var(--champ);padding:.1rem 0 .15rem;margin-right:.8rem}
+.go{font:400 .76rem var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--champ-ink);display:inline-flex;align-items:center;gap:.9rem;text-decoration:none}
+.proj h3 a::after{content:"";position:absolute;inset:0}
+.go::after{content:"";width:2rem;height:1px;background:currentColor;transition:width .35s}
+.proj:hover .go::after{width:4rem}
+.sub-h{display:flex;align-items:baseline;gap:1rem;flex-wrap:wrap;margin:0;padding-bottom:1rem;border-bottom:1px solid var(--line)}
+.sub-h h3{font-size:clamp(1.6rem,3vw,2.2rem)}
+.sub-h span{font:400 .72rem var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--champ-ink)}
+.eyebrow+h2{margin-top:1rem}
+h2+.lede{margin-top:1.25rem}
+#projects .lede{max-width:40rem}
+.featured{margin-top:3.5rem}
+.featured .proj{margin-top:2.5rem;background:var(--black);color:var(--on-dark);padding:clamp(1.25rem,3vw,2.5rem)}
+.featured .info .sub{color:var(--mute-dark)}
+.featured .badge{border-color:var(--champ);color:var(--champ-dark)}
+.featured .chips li{border-color:#6a5a45}
+.featured .go{color:var(--champ-dark)}
+.featured .vis{aspect-ratio:4/3}
+.featured .golden-mess-card{background:linear-gradient(130deg,#fff8ed,#f2dfcd);color:var(--espresso);border:1px solid #e4c5a8}
+.featured .golden-mess-card .sub{color:var(--mute)}
+.featured .golden-mess-card .badge{background:#f1dcc1;border-color:#d7b68c;color:var(--champ-ink)}
+.featured .golden-mess-card .chips li{border-color:#d3ad85}
+.featured .golden-mess-card .go{color:var(--champ-ink)}
+.featured .golden-mess-card:focus-within .vis{outline-color:var(--champ-ink)}
+.concepts{margin-top:clamp(4.5rem,9vw,7rem)}
+.concepts .list{margin-top:3rem}
+.badge.live{background:var(--champ-dark);border-color:var(--champ-dark);color:var(--black)}
+.vis{container-type:inline-size;position:relative;aspect-ratio:5/4;overflow:hidden;background:var(--t1);transition:box-shadow .5s,transform .6s}
+.proj:hover .vis{box-shadow:0 2rem 3.5rem -1.8rem var(--shadow)}
+.vis img{width:100%;height:100%;object-fit:cover}
+@media(max-width:700px){.vis{aspect-ratio:1/.95}}
+.stage{position:absolute;inset:0;font-size:1cqw}
+.stage>*{translate:0 3em;transition:translate 1s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--i,0)*.14s)}
+.stage>:nth-child(2){--i:1}.stage>:nth-child(3){--i:2}.stage>:nth-child(4){--i:3}.stage>:nth-child(5){--i:4}
+.in .stage>*{translate:0 0}
+.rv{opacity:.35;translate:0 1.6rem;transition:opacity 1s,translate 1s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;translate:0 0}
+.ph{position:absolute;width:25em;height:51em;border-radius:3.6em;background:#1d1a17;padding:.9em;box-shadow:0 2.4em 4em -1.4em rgba(50,35,15,.45);transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.proj:hover .ph,.pf:hover .ph{transform:translateY(-1.2em)}
+.scr{height:100%;border-radius:2.8em;overflow:hidden;background:#fff;display:flex;flex-direction:column;color:#2A201A}
+.hd{display:flex;align-items:center;gap:.9em;padding:2.3em 1.6em 1em}
+.hd b{font:600 1.35em var(--sans)}
+.hd small{display:block;font:400 1.05em var(--sans);margin-top:.18em;color:#6e5e51}
+.cafe-avatar{display:grid;place-items:center;flex:none;width:3.3em;height:3.3em;border-radius:50%;background:#44503F;color:#F6EEDC}
+.cafe-avatar em{font:500 1.45em var(--serif)}
+.art{flex:1;position:relative;padding:1.6em;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden}
+.art .t{font:600 3.4em/1 var(--serif);letter-spacing:-.01em;margin:0 0 .35em}
+.art .art-kicker{position:absolute;top:1.6em;left:1.6em;font:600 1.05em var(--sans);letter-spacing:.14em;text-transform:uppercase}
+.a1{background:#57412e;color:#fff}
+.a1 .slow-hour-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.a1::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(29,21,15,.91),rgba(29,21,15,.55) 29%,transparent 62%,rgba(29,21,15,.55))}
+.a1 .t,.a1 .art-note,.a1 .art-kicker{z-index:1}
+.a1 .t,.art-note{position:relative}
+.art-note{font:500 1.2em/1.4 var(--sans);margin:0}
+.a2{background:#F3E7D3;color:#3b3228}
+.a2 small{font-size:1.15em;position:absolute;top:1.5em;right:1.45em}
+.a2 ul{list-style:none;margin:.15em 0 .9em;padding:0}
+.a2 li{font:500 1.85em var(--serif);padding:.16em 0;border-bottom:1px solid rgba(59,50,40,.22)}
+.dots{display:flex;gap:.5em}.dots i{width:.6em;height:.6em;border-radius:50%;background:#BBA88F}.dots i.on{background:#8A5527}
+.a3{background:#44503F;color:#F6EEDC}
+.a3 .art-kicker{left:0;right:0;top:0;padding:1.15em 1.55em;border-top:2px solid #C0C6B4}
+.poll b{display:block;background:#F6EEDC;color:#44503F;border-radius:9em;padding:.56em 1em;font:500 1.34em var(--sans);margin-top:.48em}
+.a2,.a3{background:#463426;color:#FFF6E6}
+.art .cafe-post-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.a2 .cafe-post-photo{object-position:62% center}
+.a3 .cafe-post-photo{object-position:53% center}
+.a2::after,.a3::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(28,20,15,.96),rgba(28,20,15,.82) 43%,rgba(28,20,15,.16) 72%,rgba(28,20,15,.66))}
+.a2>:not(img),.a3>:not(img){z-index:1}
+.a2 li{border-bottom-color:rgba(255,246,230,.32)}
+.a2 .dots i{background:#BBA88F}.a2 .dots i.on{background:#FFF6E6}
+.a3 .art-kicker{top:1.6em;left:1.6em;right:auto;padding:0;border:0}
+.a3 .art-kicker,.a1 .art-kicker,.a2 .art-kicker,.a2 small{text-shadow:0 1px 4px #211710}
+.ft{display:flex;gap:1.1em;padding:.8em 1.45em .5em}
+.ft svg{width:2.15em;height:2.15em;fill:none;stroke:#2A201A;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.ft svg:last-child{margin-left:auto}
+.insta-caption{font:400 1.14em/1.35 var(--sans);margin:0;padding:0 1.3em 1.2em}
+.v-soc .p1{left:7%;top:17%;rotate:-5deg}.v-soc .p2{left:37.5%;top:10%}.v-soc .p3{left:68%;top:17%;rotate:5deg}
+@container (max-width:560px){.v-soc .stage{font-size:1.63cqw}.v-soc .p1{left:8%;top:15%}.v-soc .p2{left:51%;top:10%}.v-soc .p3{display:none}}
+
+.bw{position:absolute;background:#fff;color:#202124;overflow:hidden;box-shadow:0 2em 4em -1.6em rgba(40,30,15,.4)}
+.bar{display:flex;align-items:center;gap:.55em;padding:.75em 1.25em;background:#F1EFEB;font-size:1.1em}
+.bar i{width:.75em;height:.75em;border-radius:50%;background:#D5CFC4}
+.bar span{margin-left:.7em;background:#fff;border-radius:9em;padding:.2em 1em;color:#645E56}
+.pg{padding:1.35em 2em}
+.sb{display:flex;align-items:center;gap:.55em;border:1px solid #DDD;border-radius:9em;padding:.55em .9em;font-size:1.45em;color:#4d5156}
+.sb svg{width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:1.6}
+.search-tabs{display:flex;gap:1.5em;margin:.65em 0 .85em;border-bottom:1px solid #e5e2dc;font-size:1.15em;color:#5f6368}
+.search-tabs b{color:#1a4fa0;padding-bottom:.4em;border-bottom:1px solid currentColor}
+.res small{font-size:1.2em;color:#5f6368;display:block}
+.res h4{font:500 1.8em/1.2 var(--sans);letter-spacing:0;color:#1a4fa0;margin:.24em 0}
+.res p{font-size:1.27em;line-height:1.4;color:#4d5156;margin:0}
+.search-links{display:flex;gap:.7em 1em;flex-wrap:wrap;margin-top:.62em;color:#1a4fa0;font-size:1.13em}
+.w1{left:5%;top:7%;width:59%;height:35%}
+.w2{left:31%;top:43%;width:64%;height:51%;background:#FAF8F2;color:#354231}
+.shop-nav{display:flex;justify-content:space-between;align-items:center;gap:.6em;padding:.75em 2em;border-bottom:1px solid #DFDED2}
+.shop-nav b{font:600 1.44em var(--serif)}
+.shop-nav span{font-size:1.1em;white-space:nowrap}
+.w2 h5{font:600 2.7em/1 var(--serif);margin:0}
+.shop-intro{font-size:1.18em;margin:.4em 0 0}
+.tiles3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1em;margin-top:.9em}
+.plant-card{background:#fff;border:1px solid #E7E3D8;min-width:0}
+.tiles3 img{display:block;width:100%;height:auto;aspect-ratio:1.4;object-fit:cover;object-position:center 53%}
+.plant-detail{display:block;padding:.48em .7em .65em}
+.plant-detail b{display:block;font:600 1.47em/1.1 var(--serif);margin-bottom:.25em}
+.plant-detail small{display:block;font:400 1.05em/1.25 var(--sans);color:#586050}
+@container (max-width:560px){
+  .v-seo .stage{font-size:1.34cqw}
+  .w1{left:5%;top:5%;width:90%;height:34%}
+  .w2{left:5%;top:42%;width:90%;height:53%}
+}
+
+.card-visual{display:grid;grid-template-rows:42% 58%}
+.card-visual>.vis{aspect-ratio:auto}
+.card-visual>img{display:block;min-height:0;object-position:center 68%}
+.card-visual .stage.v-soc{font-size:.78cqw}
+.card-visual .v-soc .p1{left:16%;top:10%;rotate:-5deg}
+.card-visual .v-soc .p2{left:40%;top:6%}
+.card-visual .v-soc .p3{display:block;left:64%;top:10%;rotate:5deg}
+.card-visual .stage.v-seo{font-size:.85cqw}
+.card-visual .w1{left:4%;top:13%;width:44%;height:72%}
+.card-visual .w2{left:50%;top:13%;width:46%;height:72%}
+.card-visual .tiles3 img{aspect-ratio:1.65}
+
+.resort-visual{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(0,1fr);background:var(--black);color:var(--on-dark)}
+.resort-visual>img{display:block;min-width:0;min-height:0;object-position:55% center}
+.resort-lockup{align-self:center;padding:clamp(1rem,4cqw,3.5rem)}
+.resort-lockup small{display:block;text-transform:uppercase;letter-spacing:.18em;font-size:clamp(.6rem,1.8cqw,.8rem);color:var(--champ-dark)}
+.resort-lockup b{display:block;font:500 clamp(1.5rem,5.4cqw,4rem)/1.02 var(--serif);margin:.4em 0}
+.resort-lockup em{font:italic 400 clamp(.9rem,2.6cqw,1.4rem) var(--serif)}
+.resort-cover{grid-template-columns:minmax(0,1fr)}
+.resort-cover>img{position:absolute;inset:0;object-position:center 55%}
+.resort-cover::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(23,18,15,.96),rgba(23,18,15,.62) 26%,transparent 65%)}
+.resort-cover .resort-lockup{align-self:end;z-index:1}
+#case .resort-visual{aspect-ratio:2/1}
+.resort-gallery,.resort-ads{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin-top:1.25rem}
+.resort-gallery figure,.resort-ads figure{margin:0;min-width:0}
+.resort-gallery figure:first-child{grid-column:1/-1}
+.resort-gallery img,.resort-ad img{display:block;width:100%;height:auto;aspect-ratio:1.35;object-fit:cover}
+.resort-gallery figure:first-child img{aspect-ratio:2;object-position:center 56%}
+.resort-gallery figcaption,.resort-ads figcaption{font-size:.86rem;margin-top:.45rem}
+.resort-ad{border:1px solid var(--line);background:var(--ivory);overflow:hidden}
+.resort-ad-head,.resort-ad-body{padding:.65rem .85rem}
+.resort-ad-head{border-bottom:1px solid var(--line);font-size:.78rem}
+.resort-ad-body b{display:block;font-family:var(--serif);font-size:1.1rem}
+.resort-ad-body p{font-size:.85rem;margin:.3rem 0}
+.resort-ad-body small{display:block;margin-top:.45rem;color:var(--champ-ink)}
+.resort-ad .resort-search-title{color:#1a4fa0}
+.resort-frames{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px}
+.resort-frames img{aspect-ratio:.9}
+.resort-frames span{display:block;padding:.35rem .15rem;text-align:center;font-size:.7rem}
+@media(max-width:520px){
+  #case .resort-visual{aspect-ratio:1.25;grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto}
+  #case .resort-lockup{padding:1rem 1.15rem}
+  #case .resort-lockup b{max-width:none;margin:.25em 0}
+  .resort-ads{grid-template-columns:1fr}
+}
+
+/* approach */
+.band{background:var(--black);color:var(--on-dark)}
+.band .lede{color:var(--mute-dark)}
+.tabs{display:flex;gap:.25rem;margin:3rem 0 2.5rem;position:relative;overflow-x:auto;padding-bottom:.5rem}
+.tabs::before{content:"";position:absolute;left:0;right:0;top:1.05rem;height:1px;background:var(--line-dark)}
+.tabs button{position:relative;flex:1 0 6rem;font:400 .74rem var(--sans);letter-spacing:.2em;text-transform:uppercase;background:none;border:0;color:var(--mute-dark);padding:0;cursor:pointer;text-align:left}
+.tabs button i{display:block;width:.95rem;height:.95rem;border-radius:50%;background:var(--black);border:1px solid #6b645b;margin:.55rem 0 1rem;transition:all .3s}
+.tabs button:hover{color:var(--on-dark)}
+.tabs button[aria-pressed="true"]{color:var(--on-dark)}
+.tabs button[aria-pressed="true"] i{background:var(--champ);border-color:var(--champ);box-shadow:0 0 0 .35rem rgba(195,165,122,.2)}
+@media(max-width:560px){.tabs{flex-wrap:wrap;gap:.6rem 1.25rem;overflow:visible}.tabs::before{display:none}.tabs button{flex:0 0 auto;display:inline-flex;align-items:center;gap:.55rem;font-size:.68rem;letter-spacing:.14em;padding:.35rem 0}.tabs button i{margin:0}}
+.apanel{display:grid;gap:1.5rem 5rem;animation:rise .6s both}
+@media(min-width:820px){.apanel{grid-template-columns:1fr 1fr}}
+.apanel h3{font-size:clamp(2.1rem,4.2vw,3.2rem)}
+.apanel .n{display:block;font:italic 500 clamp(3.5rem,8vw,6rem)/1 var(--serif);color:var(--champ-dark);margin-bottom:.6rem}
+.apanel p{max-width:34rem;color:var(--on-dark)}
+.apanel .ex{border-left:1px solid var(--champ);padding-left:1.2rem;color:var(--mute-dark);font-size:1rem}
+
+/* contact */
+#contact{background:var(--cream)}
+#contact h2{font-size:clamp(3rem,9vw,7.5rem);letter-spacing:-.02em}
+#contact .lede{margin:1rem 0 1.5rem}
+.linkedin-link{display:inline-flex;align-items:center;gap:.65rem;min-height:2.75rem}
+.linkedin-link .linkedin-icon{display:block;width:1.15rem;height:1.15rem;flex:none}
+footer{background:var(--black);color:var(--mute-dark);padding-block:2.5rem;font-size:.92rem}
+footer .wrap{display:flex;align-items:center;justify-content:space-between;gap:.4rem 1rem;flex-wrap:wrap}
+footer b{font:600 1.5rem var(--serif);color:var(--on-dark)}
+footer .linkedin-link{color:var(--on-dark);text-underline-offset:.22em}
+footer .linkedin-link:focus-visible{outline-color:var(--champ-dark)}
+
+/* case study pages */
+.case{padding-block:clamp(2.5rem,6vw,4.5rem) clamp(3.5rem,8vw,6rem)}
+.back{display:inline-block;margin-bottom:2rem;font:400 .76rem var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--champ-ink)}
+.case h1{font-size:clamp(2.8rem,8vw,6rem);margin-bottom:1.25rem;letter-spacing:-.02em}
+.lead{font:500 clamp(1.3rem,2.4vw,1.7rem)/1.35 var(--serif);color:var(--mute);max-width:42rem}
+.notice{border:1px solid var(--champ);background:var(--cream);padding:1.1rem 1.4rem;margin:2rem 0 2.75rem;max-width:46rem;font-size:.98rem}
+.case:has(.golden-mess-editorial){padding-block:clamp(1.75rem,4vw,3rem) clamp(2.5rem,5vw,4rem)}
+.golden-mess-editorial .back{margin-bottom:1rem}
+.golden-mess-editorial h1{margin-bottom:.75rem}
+.golden-mess-editorial .notice{margin:1rem 0 1.4rem;padding:.85rem 1.1rem;background:#f6e8dc;border-color:#dab3a7}
+.golden-mess-editorial .golden-mess-case{aspect-ratio:1.55}
+.golden-mess-editorial .cs{margin-top:1.65rem;padding-block:1.65rem 0;gap:.65rem 2.5rem;border-top-color:#ddc1ad}
+.golden-mess-editorial .tile{background:#fbf2e8}
+.golden-mess-editorial .next{margin-top:2rem;padding-top:1.35rem;border-top-color:#ddc1ad}
+@media(min-width:860px){
+  .golden-mess-editorial .cs{grid-template-columns:1fr 2.15fr}
+  .golden-mess-editorial .tiles{grid-template-columns:repeat(6,minmax(0,1fr));margin-top:0}
+  .golden-mess-editorial .tile{grid-column:span 2}
+}
+@media(max-width:560px){.golden-mess-editorial .golden-mess-case{aspect-ratio:1.23}}
+.case-visual{display:grid;grid-template-columns:1.7fr 1fr;grid-template-areas:"scene detail" "mock mock";gap:.65rem}
+.case-visual .vis{grid-area:mock}
+.case-photo{margin:0;position:relative;overflow:hidden;aspect-ratio:1.45;background:var(--cream)}
+.case-photo img{display:block;width:100%;height:100%;position:absolute;inset:0;object-fit:cover}
+.case-photo.scene{grid-area:scene}
+.case-photo.detail{grid-area:detail;aspect-ratio:auto}
+@media(max-width:600px){
+  .case-visual.social-campaign .vis{aspect-ratio:1/.77}
+  .case-visual .v-soc .stage{font-size:1.2cqw}
+  .case-visual .v-soc .p1{left:4%;top:13%;rotate:-3deg}
+  .case-visual .v-soc .p2{left:35%;top:7%}
+  .case-visual .v-soc .p3{display:block;left:66%;top:13%;rotate:3deg}
+}
+@media(min-width:1024px){
+  .case-visual{grid-template-columns:2fr 3fr;grid-template-rows:3fr 2fr;grid-template-areas:"scene mock" "detail mock";gap:.85rem}
+  .case-visual.seo-strategy{grid-template-columns:3fr 2fr;grid-template-rows:2fr 1fr;grid-template-areas:"mock scene" "mock detail"}
+  .case-photo{aspect-ratio:auto;min-height:0}
+  .case-visual.seo-strategy .detail img{object-position:center 61%}
+}
+
+.cs{padding-top:3rem;border-top:1px solid var(--line);margin-top:3rem;display:grid;gap:1.25rem 5rem}
+@media(min-width:860px){.cs{grid-template-columns:1fr 1.7fr}}
+.cs>*{min-width:0}
+.cs h2{font-size:clamp(2rem,3.4vw,2.8rem)}
+.cs .body>*:last-child{margin-bottom:0}
+.cs ul.pl{padding-left:1.2rem;margin:0 0 1em}
+.cs li{margin-bottom:.45rem}
+.bigp{font:500 clamp(1.5rem,2.8vw,2.1rem)/1.28 var(--serif)}
+.tiles{display:grid;gap:1px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));margin:1.2rem 0 0;background:var(--line);border:1px solid var(--line)}
+.tile{background:var(--ivory);padding:1.3rem 1.4rem;transition:background .3s}
+.tile:hover{background:var(--cream)}
+.tile b{display:block;font:500 1.45rem/1.15 var(--serif);margin-bottom:.35rem}
+.phones{display:grid;gap:1.75rem;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));margin-top:1.2rem}
+.pf{margin:0}
+.pbox{container-type:inline-size;position:relative;aspect-ratio:1/1.5;overflow:hidden;background:var(--t1)}
+.pbox .stage{font-size:2.8cqw}
+.pbox .ph{left:calc(50% - 12.5em);top:2.4em}
+.pf figcaption{padding:.9rem 0 0;font-size:.98rem}
+.pf figcaption b{display:block;font:500 1.4rem var(--serif);color:var(--champ-ink)}
+.tw{overflow-x:auto;margin-top:1.2rem}
+table{border-collapse:collapse;width:100%;min-width:30rem;font-size:.97rem}
+th,td{text-align:left;padding:.8rem .8rem;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:400 .7rem var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--champ-ink)}
+.ip{display:inline-block;padding:.05rem .7rem;font:400 .68rem var(--sans);letter-spacing:.14em;text-transform:uppercase;border:1px solid var(--champ);color:var(--champ-ink)}
+.ip.buy{background:var(--champ-ink);color:var(--ivory);border-color:var(--champ-ink)}
+.serp{background:#fff;color:#202124;padding:1.2rem 1.4rem;max-width:620px;margin:1.2rem 0;box-shadow:0 1.4rem 2.6rem -1.6rem var(--shadow)}
+.serp small{display:block;color:#5f6368;font-size:.85rem}
+.serp h4{font:500 1.3rem/1.3 var(--sans);letter-spacing:0;color:#1a4fa0;margin:.3rem 0}
+.serp p{color:#4d5156;font-size:.95rem;margin:0}
+.pagem{background:var(--cream);padding:1.5rem;max-width:620px}
+.pagem small{font:400 .7rem var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--champ-ink)}
+.pagem h3{font-size:clamp(1.9rem,3.4vw,2.6rem);margin-top:.4rem}
+.tree{display:grid;justify-items:center;gap:.9rem;margin:1.2rem 0 1.6rem}
+.tree .box{background:var(--cream);padding:.55rem 1.1rem;font-weight:400;text-align:center;border:1px solid var(--line)}
+.tree .home{background:var(--black);color:var(--ivory);border-color:var(--black)}
+.tree .kids{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:.9rem;width:100%;position:relative;padding-top:1.1rem}
+.tree .kids::before{content:"";position:absolute;top:0;left:15%;right:15%;border-top:1px solid var(--champ)}
+.tree .tg{display:flex;gap:.3rem;flex-wrap:wrap;justify-content:center;margin-top:.5rem}.tree .tg i{font-style:normal;font-size:.76rem;color:var(--mute);border:1px solid var(--line);padding:0 .5rem}
+.pal{display:grid;grid-template-columns:repeat(auto-fit,minmax(95px,1fr));gap:.7rem;margin:1.4rem 0 0}
+.pal div{border:1px solid var(--line);background:var(--ivory);font-size:.85rem}
+.pal i{display:block;height:4rem}.pal span{display:block;padding:.45rem .65rem}.pal em{display:block;font-style:normal;color:var(--mute);font-size:.76rem}
+.next{margin-top:4.5rem;padding-top:2.25rem;border-top:1px solid var(--line);display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;translate:none}.stage>*{translate:none}}
+
+/* Golden Mess project palette */
+.golden-mess-card,.case:has(.golden-mess-editorial){
+  --gm-ink:#ddd0bf;
+  --gm-panel:#ede4d7;
+  --gm-ivory:var(--espresso);
+  --gm-muted:#514438;
+  --gm-gold:#705431;
+  --gm-border:#af9980;
+}
+.featured .golden-mess-card{
+  background:var(--gm-ink);color:var(--gm-ivory);
+  border:1px solid var(--gm-border);
+  padding:clamp(1.4rem,3.8vw,3.4rem);
+}
+.featured .golden-mess-card h3{font-size:clamp(2.9rem,5vw,4.75rem)}
+.featured .golden-mess-card .sub{color:var(--gm-muted)}
+.featured .golden-mess-card .badge,.golden-mess-editorial .badge.live{
+  background:transparent;border-color:var(--gm-border);color:var(--gm-gold);
+}
+.featured .golden-mess-card .chips li{border-color:var(--gm-border)}
+.featured .golden-mess-card .go,.golden-mess-editorial .back,.golden-mess-editorial .eyebrow{
+  color:var(--gm-gold);
+}
+.featured .golden-mess-card:focus-within .vis,.golden-mess-editorial :focus-visible{
+  outline-color:var(--gm-gold);
+}
+.golden-mess-card .vis,.golden-mess-editorial .golden-mess-case{
+  border:1px solid var(--gm-border);
+}
+.case:has(.golden-mess-editorial){
+  background:var(--gm-ink);color:var(--gm-ivory);
+}
+.golden-mess-editorial .lead{color:var(--gm-muted)}
+.golden-mess-editorial .notice,.golden-mess-editorial .tile{
+  background:var(--gm-panel);border-color:var(--gm-border);
+}
+.golden-mess-editorial .tile:hover{background:#f0e9df}
+.golden-mess-editorial .cs,.golden-mess-editorial .next,.golden-mess-editorial .tiles{
+  border-color:var(--gm-border);
+}
+.golden-mess-editorial .tiles{background:var(--gm-border)}
+.golden-mess-editorial .tile b{color:var(--gm-gold)}
+.golden-mess-editorial .next .btn{
+  background:var(--gm-gold);border-color:var(--gm-gold);color:#fff8ee;
+}
+.golden-mess-editorial .next .btn.ghost{
+  background:transparent;border-color:var(--gm-border);color:var(--gm-ivory);
+}
+.golden-mess-editorial .next .btn:hover{background:var(--espresso);color:var(--ivory)}
+
+.golden-mess-editorial .golden-mess-teaser{
+  display:grid;
+  grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);
+  align-items:center;
+  border:1px solid var(--gm-border);
+  background:linear-gradient(115deg,#efe5d5,#e6d7c1);
+  margin:1.25rem 0 1.7rem;
+}
+.gm-teaser-copy{
+  position:relative;
+  isolation:isolate;
+  overflow:hidden;
+  display:grid;
+  gap:.85rem;
+  padding:clamp(1.5rem,4vw,3.5rem);
+}
+.gm-teaser-copy::before{
+  content:"";
+  position:absolute;
+  z-index:-1;
+  width:clamp(10rem,20vw,18rem);
+  aspect-ratio:1;
+  inset:auto -4.5rem -7rem auto;
+  border:1px solid #ad905f;
+  border-radius:50%;
+  box-shadow:0 0 0 8px #e9ddcc,0 0 0 9px #b49a72,0 0 0 16px #e9ddcc,0 0 0 17px #c5ad86;
+  pointer-events:none;
+}
+.gm-teaser-copy::after{
+  content:"";
+  display:block;
+  width:clamp(3.5rem,10vw,6.5rem);
+  height:1px;
+  margin-top:.35rem;
+  background:linear-gradient(90deg,#8e713e,#c6a66b,#a4854d);
+}
+.golden-mess-editorial .golden-mess-teaser h2{
+  margin:0;
+  font-size:clamp(2.25rem,4.5vw,4.2rem);
+  line-height:.97;
+}
+.golden-mess-teaser h2 em{display:block;color:var(--gm-gold);font-weight:500}
+.gm-teaser-copy p{margin:0;color:var(--gm-muted)}
+.golden-mess-teaser .golden-mess-case{
+  aspect-ratio:1.25;
+  border:0;
+  border-left:1px solid var(--gm-border);
+}
+@media(max-width:760px){
+  .golden-mess-editorial .golden-mess-teaser{grid-template-columns:1fr}
+  .golden-mess-teaser .golden-mess-case{border:0;border-top:1px solid var(--gm-border)}
+}
+
+.gm-teaser-copy::after{
+  background:linear-gradient(95deg,#8e713e 15%,#c6a66b 39%,#fff5da 50%,#a4854d 66%);
+  background-size:250% 100%;
+  animation:gm-foil-shimmer 2.6s ease-out .35s 1 both;
+}
+@keyframes gm-foil-shimmer{from{background-position:100% 0}to{background-position:0 0}}
+.gm-stationery{grid-column:1/-1;border-top:1px solid var(--gm-border)}
+.gm-stationery summary{
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  min-height:3rem;padding:.8rem clamp(1.5rem,4vw,3.5rem);
+  color:var(--gm-gold);cursor:pointer;font-weight:500;list-style:none;
+}
+.gm-stationery summary::-webkit-details-marker{display:none}
+.gm-stationery summary::after{content:"+";font-size:1.4rem;line-height:1}
+.gm-stationery[open] summary::after{content:"−"}
+.gm-stationery summary:hover{background:#f2e9dc}
+.gm-stationery-detail{
+  display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;
+  gap:1rem 2rem;padding:0 clamp(1.5rem,4vw,3.5rem) 1.5rem;
+}
+.gm-stationery-detail img{display:block;width:100%;height:auto;border:1px solid var(--gm-border)}
+.gm-stationery-detail p{max-width:28ch;margin:0;color:var(--gm-muted)}
+@media(max-width:760px){.gm-stationery-detail{grid-template-columns:1fr}}
+
+/* Portfolio spacing and layout */
+body{font-weight:400;line-height:1.62}
+section{padding-block:clamp(2.75rem,6vw,5rem)}
+.hero{padding-block:clamp(2rem,5.5vw,4.25rem)}
+.hero .wrap{gap:clamp(1.5rem,4vw,3rem)}
+.hero-copy{padding:0}
+.hero h1{font-size:clamp(4rem,9vw,8rem);margin-top:.55rem}
+.hero .tag{max-width:21ch;font-size:clamp(1.55rem,3vw,2.55rem);color:var(--champ-ink);margin-top:.85rem;text-wrap:balance}
+.hero .intro{font-size:1rem}
+.hero-fig{margin:0 .5rem .5rem 0;align-self:center;min-width:0}
+.hero-fig .frame{aspect-ratio:3/2;animation:none}
+.hero-fig img{display:block;height:auto;animation:none}
+.hero-fig::before{inset:.75rem -.5rem -.5rem .75rem}
+.hero .rule{margin-block:1.05rem}
+.cta{margin-top:1.35rem}
+.panel{min-height:0;padding:clamp(1.35rem,3vw,2.25rem);gap:.55rem}
+.panel svg{width:2rem;height:2rem;margin:0 0 .15rem}
+.panel h3{font-size:1.65rem}
+.about{gap:1.25rem clamp(2rem,5vw,4rem)}
+.about .big{margin-top:0;margin-bottom:1rem}
+.now{margin-top:1.5rem}
+.now li{grid-template-columns:minmax(5.75rem,32%) 1fr;padding:.65rem 0}
+.q .wrap{grid-template-columns:minmax(0,1fr) auto;gap:1rem;padding-block:clamp(1.3rem,4vw,2.5rem)}
+.q .seal{width:clamp(3.75rem,11vw,7rem);height:auto}
+.q blockquote{font-size:clamp(1.45rem,3.8vw,2.9rem)}
+.skills{margin-top:1.6rem;gap:1.5rem clamp(2rem,5vw,4rem)}
+.row{padding:.9rem 0}
+.tags{flex-basis:9.5rem}
+.grp.learn{padding:1.25rem 1.5rem}
+.featured{margin-top:1.75rem}
+.featured .proj{margin-top:1rem}
+.featured .vis{aspect-ratio:1.5}
+.featured .info h3{margin-bottom:.3rem}
+.concepts{margin-top:clamp(2rem,4.5vw,3.5rem)}
+.concepts .list{margin-top:1rem;gap:clamp(1.5rem,3.3vw,2.5rem)}
+.concepts .proj{grid-template-columns:minmax(0,1fr);align-content:start;gap:.9rem}
+.concepts .proj:nth-child(even) .vis{order:0}
+.concepts .proj .vis{aspect-ratio:1.4}
+.concepts .info h3{font-size:clamp(1.75rem,3vw,2.4rem)}
+.info .sub{margin:.35rem 0 .7rem}
+.info p{margin-block:0 .7rem}
+.info .badge{margin-bottom:.6rem}
+.info .chips{margin:.55rem 0 .85rem}
+.info .chips li{margin-right:0;letter-spacing:.03em}
+.apanel{gap:.7rem 2rem}
+.apanel .n{font-size:clamp(2rem,4vw,3.5rem)}
+.apanel p:first-child{margin-top:0}
+.case,.case:has(.golden-mess-editorial){padding-block:clamp(1.65rem,4vw,3rem)}
+.case .back{margin-bottom:.85rem}
+.case .badge{margin-bottom:.55rem}
+.case .eyebrow{margin-block:.45rem}
+.case h1{margin-bottom:.8rem}
+.case .lead{margin:.6rem 0}
+.case .notice{margin:.9rem 0 1.25rem;padding:.7rem 1rem}
+.zurea-live{margin:.6rem 0 1.15rem}
+.cs,.golden-mess-editorial .cs{grid-template-columns:minmax(0,1fr);gap:.55rem 2rem;margin-top:1.35rem;padding-block:1.3rem 0}
+.cs .body>p:first-child{margin-top:0}
+.cs .tiles,.golden-mess-editorial .tiles{display:flex;flex-wrap:wrap;gap:1px;margin-top:.8rem}
+.cs .tile,.golden-mess-editorial .tile{flex:1 1 12rem;padding:.85rem 1rem}
+.cs-gallery .body>p{max-width:68ch}
+.phones{grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(.8rem,2vw,1.4rem);margin-top:.75rem}
+.pbox{aspect-ratio:1/1.42}
+.resort-gallery{grid-template-columns:repeat(3,minmax(0,1fr))}
+.resort-gallery figure:first-child{grid-column:auto}
+.resort-gallery figure:first-child img{aspect-ratio:1.35}
+.zurea-gallery:not(.zurea-identity){grid-template-columns:repeat(2,minmax(0,1fr))}
+.zurea-identity{grid-template-columns:repeat(3,minmax(0,1fr))}
+.zurea-identity figure:first-child{grid-column:auto}
+.zurea-identity figure:first-child img{aspect-ratio:4/3}
+.case .next{margin-top:1.75rem;padding-top:1.1rem}
+.golden-mess-editorial .golden-mess-teaser{margin-block:.7rem 1.1rem}
+.gm-site-excerpt{margin:.8rem 0 0;width:min(100%,22rem)}
+.gm-site-excerpt img{display:block;width:100%;height:auto;border:1px solid var(--gm-border)}
+.gm-site-excerpt figcaption{color:var(--gm-muted);font-size:.85rem;margin-top:.4rem}
+footer{padding-block:1.25rem}
+@media(min-width:700px){
+  .hero .wrap,.featured .proj{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .concepts .list{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .zurea-gallery:not(.zurea-identity){grid-template-columns:repeat(4,minmax(0,1fr))}
+  .cs-excerpt .body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1.2rem}
+  .cs-excerpt .gm-site-excerpt{margin:0}
+}
+@media(min-width:1000px){
+  .cs:not(.cs-gallery),.golden-mess-editorial .cs:not(.cs-gallery){grid-template-columns:minmax(0,1fr) minmax(0,2.75fr)}
+  .case>.wrap>.vis.zurea-cover{aspect-ratio:2.2}
+}
+@media(max-width:699px){
+  .hero .wrap{grid-template-columns:minmax(0,1fr)}
+  .hero .intro{max-width:38ch}
+  .hero .cta{margin-top:1.05rem}
+  .hero .btn{padding:.75rem 1.05rem}
+  .hero h1{font-size:clamp(3.65rem,13vw,5rem)}
+  .phones,.resort-gallery,.zurea-identity{grid-template-columns:minmax(0,1fr)}
+  .phones .pbox{max-width:20rem}
+  .zurea-identity img,.zurea-identity figure:first-child img{aspect-ratio:16/10}
+  .q .wrap{grid-template-columns:minmax(0,1fr) auto}
+}
+
+</style>
+</head>
+<body>
+<a class="skip" href="#home">Skip to content</a>
+<noscript><p style="padding:1rem;text-align:center">This portfolio needs JavaScript to show its content. Please turn it on, or try another browser.</p></noscript>
+<header><div class="wrap">
+  <a class="logo" href="#top">Evelina</a>
+  <nav aria-label="Main"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#approach">Approach</a><a class="nav-cta" href="#contact">Contact</a></nav>
+</div></header>
+
+<main id="home" tabindex="-1">
+  <div class="hero" id="top"><div class="wrap">
+    <div class="hero-copy fade">
+      <p class="eyebrow" id="who"></p>
+      <h1 id="name"></h1>
+      <p class="tag" id="headline"></p>
+      <span class="rule"></span>
+      <p class="intro" id="intro"></p>
+      <div class="cta"><a class="btn" href="#projects">Explore my projects <svg viewBox="0 0 20 12" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M0 6h18M13 1l5 5-5 5"/></svg></a></div>
+    </div>
+    <figure class="hero-fig">
+      <div class="frame"><img id="portrait" src="images/evelina-approved-portrait.png" width="1536" height="1024" alt="Portrait of Evelina in a black blazer and gold jewellery, resting her chin on her hand."></div>
+    </figure>
+  </div></div>
+
+  <div class="panels" id="focus"></div>
+
+  <section id="about"><div class="wrap about">
+    <div><p class="eyebrow">About me</p><h2>Creative direction with <em>a strategic eye.</em></h2><ul class="now" id="now"></ul></div>
+    <div id="aboutText"></div>
+  </div></section>
+
+  <div class="q"><div class="wrap">
+    <blockquote id="quote"></blockquote>
+    <svg class="seal" viewBox="0 0 120 120" role="img" aria-label="EJ seal reading: curious, considered, creative">
+      <defs>
+        <path id="seal-upper-arc" d="M17 60a43 43 0 1 1 86 0a43 43 0 1 1-86 0"/>
+        <path id="seal-lower-arc" d="M60 9a51 51 0 1 0 0 102a51 51 0 1 0 0-102"/>
+      </defs>
+      <circle cx="60" cy="60" r="57"/>
+      <circle cx="60" cy="60" r="38"/>
+      <g aria-hidden="true" fill="var(--champ-dark)">
+        <path class="seal-separators" d="M20.16 37h.01M99.84 37h.01M60 106h.01" stroke="var(--champ-dark)" stroke-width="1.6" stroke-linecap="round"/>
+        <text text-anchor="middle"><textPath href="#seal-upper-arc" startOffset="25%">Curious</textPath></text>
+        <text text-anchor="middle"><textPath href="#seal-lower-arc" startOffset="66.6667%">Considered</textPath></text>
+        <text text-anchor="middle"><textPath href="#seal-lower-arc" startOffset="33.3333%">Creative</textPath></text>
+        <text class="m" x="60" y="66" text-anchor="middle">EJ</text>
+      </g>
+    </svg>
+  </div></div>
+
+  <section id="skills"><div class="wrap">
+    <p class="eyebrow">Skills</p>
+    <h2>What I bring <em>to a project.</em></h2>
+    <p class="lede">Explore how I’ve applied these skills in the case studies.</p>
+    <div class="skills">
+      <div class="grp done"><h3>Applied skills</h3><p>Brand, web and campaign work.</p><div id="done"></div></div>
+      <div class="grp learn"><h3>Continuing development</h3><p>Current areas of study and practice.</p><div id="learn"></div></div>
+    </div>
+  </div></section>
+
+  <section id="projects"><div class="wrap">
+    <p class="eyebrow">Selected work</p>
+    <h2>My <em>projects</em></h2>
+    <p class="lede">An independent brand in development and three fictional concepts spanning skincare e-commerce, hospitality and café marketing.</p>
+    <div class="featured"><div class="sub-h"><h3>Independent brand</h3></div><div id="real"></div></div>
+    <div class="concepts"><div class="sub-h"><h3>Fictional concepts</h3></div><div class="list" id="cards"></div></div>
+  </div></section>
+
+  <section id="approach" class="band"><div class="wrap">
+    <p class="eyebrow">My approach</p>
+    <h2>How I approach a <em>marketing challenge</em></h2>
+    <p class="lede">Five steps, in order. Select a step to see what it means in practice.</p>
+    <div class="tabs" role="group" aria-label="Approach steps" id="tabs"></div>
+    <div id="apanel" class="apanel" aria-live="polite"></div>
+  </div></section>
+
+  <section id="contact"><div class="wrap">
+    <p class="eyebrow">Get in touch</p>
+    <h2>Let’s <em>talk.</em></h2>
+    <p class="lede">If you’re developing a brand, planning a website or looking for help with content strategy, message me on LinkedIn.</p>
+    <a class="btn linkedin-link" href="https://www.linkedin.com/in/evelina-j-828969454/"><svg class="linkedin-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><use href="#linkedin-icon"/></svg>Message me on LinkedIn</a>
+  </div></section>
+
+</main>
+
+<main id="case" class="case" tabindex="-1" hidden></main>
+
+<footer><div class="wrap"><b>Evelina</b><span id="foot"></span>
+  <a class="linkedin-link" href="https://www.linkedin.com/in/evelina-j-828969454/" aria-label="Evelina on LinkedIn"><svg class="linkedin-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><use href="#linkedin-icon"/></svg>LinkedIn</a>
+</div></footer>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><path id="linkedin-icon" d="M20.45 20.45H16.9v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.42v1.56h.05a3.74 3.74 0 0 1 3.37-1.85c3.6 0 4.26 2.37 4.26 5.46zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56zM22.23 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.46c.98 0 1.77-.77 1.77-1.73V1.73C24 .77 23.21 0 22.23 0z"/></defs></svg>
+
+<script>
+/* ====================================================================
+   EDIT YOUR CONTENT HERE. Change the text between the quote marks.
+   Keep the quote marks and commas. Save, then refresh the page.
+   ==================================================================== */
+const SITE = {
+  name: "Evelina",
+  who: "Creative professional & entrepreneur · London",
+  headline: "Digital Marketing & Creative Specialist",
+  intro: "I help founders and small businesses clarify their brand, design websites and plan content around what their audiences need. I bring audience research, creative direction and AI-assisted content into the work.",
+  focus: [
+    {n:"Audience research", d:"Understanding who I’m speaking to, what they search for and what they care about.", dark:true, i:"M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM16.5 16.5 22 22"},
+    {n:"Brand and creativity", d:"Shaping a clear look, voice and idea that can travel across every platform.", dark:false, i:"M9 12a5 5 0 1 0 10 0 5 5 0 0 0-10 0zM3 12a5 5 0 1 0 10 0 5 5 0 0 0-10 0z"},
+    {n:"Search and social", d:"Planning content and SEO so the right people can find it, and want to stay.", dark:true, i:"M3 19l6-7 4 4 8-10M16 6h5v5"}
+  ],
+  now: [["Based in","London"],["Independent work","Founder of Golden Mess"],["Ongoing studies","Digital Marketing, Social Media & AI · Intech Centre"]],
+  about: [
+    "I’m Evelina, a London-based independent creative professional and the founder of Golden Mess, a lifestyle brand I’m developing. My work spans brand strategy, website design and digital marketing.",
+    "I use audience research and search intent to guide creative decisions, from a brand’s tone of voice to how a website helps someone find what they came for. I use AI to explore ideas and speed up prototyping. I review its output for accuracy, consistency and fit with the brief.",
+    "I’m currently studying Digital Marketing, Social Media & AI at Intech Centre. I’m interested in creative and digital marketing collaborations, especially in lifestyle, beauty and hospitality."
+  ],
+  quote: "Start with what people need. <em>Make it worth their attention.</em>",
+  done: [
+    {n:"Brand development and creative direction", d:"Positioning, tone of voice, visual identity and art direction.", u:["golden-mess","zurea","zanzibar-resort"]},
+    {n:"Website design and development", d:"Responsive page design, product discovery and enquiry journeys.", u:["golden-mess","zurea","zanzibar-resort"]},
+    {n:"Digital marketing strategy", d:"Audience research, search intent, channel planning and measurement design.", u:["social-campaign","zanzibar-resort"]},
+    {n:"Content and AI-assisted production", d:"Content pillars, campaign mockups and rapid visual exploration with hands-on review.", u:["golden-mess","social-campaign"]}
+  ],
+  learn: [
+    {n:"Email marketing", d:"Consent, subscriber journeys and welcome emails."},
+    {n:"Analytics and reporting", d:"Turning performance measures into decisions about what to test next."}
+  ],
+  approach: [
+    {n:"Research", h:"Understand people before planning anything.", p:"I start with who the audience is, what they search for and watch, and what competitors already do. I note what I know, what I’m assuming and what I still need to check.", e:"In the Solea Zanzibar concept, I mapped travel searches to the relevant stay and wellness pages."},
+    {n:"Creativity", h:"Find an idea worth repeating.", p:"A good campaign has one clear idea that can show up in many formats. I sketch several routes, then choose the one that fits the audience and the budget.", e:"In the social media exercise, “The Slow Hour” became posts, stories and an in-café prompt."},
+    {n:"Strategy", h:"Give each channel a clear job.", p:"I turn research and ideas into goals, priorities and a simple plan: who we’re talking to, on which channels, with which message, in what order.", e:"For Solea Zanzibar, social introduces the experience and search serves high-intent travel queries."},
+    {n:"Execution", h:"Make it real, then make it consistent.", p:"I draft the content, plan the pages and set up a realistic schedule. I use AI to explore drafts and refine the work against the brief and the brand voice.", e:"The sample posts, page titles and on-page copy in my projects were written this way."},
+    {n:"Measurement", h:"Decide how you’ll know it worked.", p:"Before launching, I choose a few meaningful measures and what I’ll do with them. Then I review, learn and adjust.", e:"The Solea Zanzibar and Maple Moss Café concepts each include a proposed measurement plan."}
+  ]
+};
+
+/* photo: optional. Add a picture path such as "images/cafe.jpg" to show a photo on that project card instead of the mockup. */
+const PROJECTS = [
+  { id:"social-campaign", title:"Maple Moss Café", sub:"Digital marketing case study", badge:"Independent concept project", tint:"#E9DFD0", photo:"",
+   blurb:"A four-week Instagram campaign concept to turn a fictional neighbourhood café’s quiet weekday afternoons into a reason to visit.",
+   tags:["Brand Awareness","Social Media Marketing","Campaign Planning"],
+   lead:"A concept campaign for an imaginary independent café, built to practise turning one idea into a plan, a set of posts and a way to measure it.",
+   notice:"Maple Moss Café is fictional. I planned the campaign, wrote sample content and set out how I would measure it. The campaign did not run.",
+   pal:[["Oat","#EADBC4"],["Caramel","#B9763A"],["Espresso","#3B2A20"],["Moss","#44503F"],["Cream","#FFF6E6"]],
+   sections:[
+    {h:"The brief", p:"Maple Moss is an invented independent café in a London neighbourhood. It’s busy at weekends and quiet on weekday afternoons. The goal I set: bring in more weekday regulars over four weeks."},
+    {h:"Audience", v:"tiles", p:"These are my starting assumptions, which a real project would test with surveys and café staff:", list:["People who work or study remotely and want somewhere calm to settle for a few hours.","Local parents after the school run.","Students who want a place to meet that isn’t too loud."]},
+    {h:"The idea: The Slow Hour", v:"big", p:"Invite people to take one unhurried hour in the afternoon. Every post shows what a slow hour looks like, from a first coffee to a finished chapter, and gives people a reason to try it this week."},
+    {h:"Look and tone", v:"pal", p:"A warm, simple palette and a calm voice: short sentences, gentle invitations and no pressure. Concept only."},
+    {h:"Content pillars", v:"tiles", list:["The Slow Hour: calm, visual moments and simple tips.","Behind the bar: how drinks and bakes are made.","Regulars: stories from the neighbourhood.","Offers: a weekday afternoon deal with a clear call to action."]},
+    {h:"Sample content", v:"phones", p:"Example concepts I wrote for the first week:", cards:[
+      {t:"Reel (15 seconds)", x:"Close-up of a flat white being poured, then a hand turning a page. Caption: “Weekday afternoons are for slow hours. Come and take yours.”"},
+      {t:"Carousel (4 slides)", x:"“Four ways to spend a slow hour.” Read, sketch, plan your week, do nothing at all. Final slide: afternoon offer."},
+      {t:"Story poll", x:"“What would you do with a slow hour? Read / Catch up with a friend / Work in peace.” Replies guide next week’s posts."}]},
+    {h:"How I’d measure it", v:"tiles", p:"I’d set targets before launch, then review weekly. Nothing here has been run, so no results are claimed.", list:["Reach and saves: to see which ideas resonate.","Profile visits and link clicks: to see interest turning into action.","Offer redemptions at the till: to connect posts to visits."]}
+   ]},
+ { id:"golden-mess", real:true, title:"Golden Mess", sub:"Brand development & digital marketing", badge:"Founder project · In development", tint:"#F1DCC1", photo:"",
+   blurb:"My independent, personality-led lifestyle brand. I developed its positioning, creative direction and visual identity, then translated them into a responsive website concept.",
+   tags:["Brand Development","Creative Direction","Visual Identity","Digital Marketing"],
+   lead:"I’m building Golden Mess around a recognisable heroine and the humour, ambition and everyday chaos of her world. The brand’s tagline is “The mess is real. But so is the magic.”",
+   notice:"Golden Mess is my own independent brand in development. The work shown here is a selection from my portfolio, and launch outcomes have not been measured.",
+   sections:[
+    {h:"Brand and creative direction", p:"I developed a warm, editorial visual identity with Cormorant Garamond, layered neutrals and soft metallic accents. Character-led imagery and conversational copy give the brand a consistent personality across the website and creative materials."},
+    {h:"Selected website preview", v:"gm-preview", p:"The mobile homepage introduces the heroine and brand voice straight away. I used a clear headline, a short brand story and distinct next steps to make the first visit easy to navigate."},
+    {h:"Digital marketing", p:"I used audience research and search-intent exploration to inform the site’s messaging and content planning. I also translated the brand voice into short-form storytelling concepts and mapped how visitors could move from discovery to exploring the brand."}
+   ]},
+ { id:"zanzibar-resort", title:"Solea Zanzibar", sub:"Luxury hospitality website & marketing strategy", badge:"Independent concept project", tint:"#E9DFD0", photo:"",
+   blurb:"A fictional Zanzibar retreat with an enquiry-led website concept and a campaign spanning social discovery and paid search.",
+   tags:["Paid Advertising","Hospitality Branding","Audience Targeting","Creative Strategy"],
+   lead:"A campaign concept for an imagined boutique retreat on the Zanzibar coast, built around private villas, open-air wellness and seasonal dining.",
+   notice:"Solea Zanzibar is a fictional resort. I designed the enquiry-led website concept and planned how social and search could support it. The imagery is generated. The campaign did not run.",
+   sections:[
+    {h:"The brief", p:"Develop a boutique hospitality brand that makes privacy and time outdoors feel worth travelling for. The website concept leads with villas, wellness and dining, with a clear route from inspiration to a stay enquiry."},
+    {h:"Audience and message", v:"tiles", p:"I’d test two UK audience hypotheses in separate ad sets, keeping geography and the call to action consistent.", list:[
+      "Couples planning a premium escape: Lead with private pools, spacious terraces and time together.",
+      "Wellness and design-led travellers: Lead with open-air rituals, natural materials and seasonal food."
+    ]},
+    {h:"Brand and campaign concept", v:"resort-gallery", p:"“Stay close to nature.” The creative moves from a coastal villa to a shaded bathing terrace, a quiet morning ritual and dinner in the open air. The concept proposes passive shade, durable materials and seasonal menus. Any environmental or sourcing claims would need evidence before use in a real campaign."},
+    {h:"Campaign in practice", v:"resort-ads", p:"Paid social introduces the experience, Search answers a specific travel query, and the landing page gives visitors a clear path to enquire."},
+    {h:"Channel strategy", v:"tiles", list:[
+      "Discovery: Run separate Instagram Reel variants led by the villa or the wellness experience. Both use ‘Explore the stay’.",
+      "Consideration: Use the Stay, Restore, Dine carousel for visitors and social engagers where consent and audience size permit. Organic photo essays and short videos extend each theme.",
+      "High intent: Start with tightly grouped Google Search terms such as ‘boutique resort Zanzibar’ and ‘luxury wellness retreat Zanzibar’. Review search terms and exclude irrelevant queries such as jobs or day passes."
+    ]},
+    {h:"Test and measurement plan", v:"tiles", p:"In a real launch I’d compare the villa-led and wellness-led openings within each audience while holding the offer and call to action constant.", list:[
+      "Attribution: Tag campaigns and placements so landing visits, enquiry starts and completed enquiries can be traced to their source.",
+      "Lead quality: Review completed enquiries by campaign, with qualification based on dates, party size and fit for the stay.",
+      "Decision: Use completed enquiries and lead quality to guide spend. Use landing visits and enquiry starts to diagnose where interest drops away."
+    ]}
+   ]},
+ {
+  "id": "zurea",
+  "title": "ZURÉA Tanzanian Botanics",
+  "sub": "Brand Identity · Packaging · E-commerce",
+  "badge": "Independent concept project",
+  "blurb": "A luxury botanical skincare brand and interactive e-commerce concept for Aureva Zanzibar Resort.",
+  "tags": [
+    "Brand Identity",
+    "Product Packaging",
+    "Responsive Web Development",
+    "E-commerce"
+  ],
+  "lead": "A luxury botanical skincare brand and interactive e-commerce concept for Aureva Zanzibar Resort, inspired by Tanzanian botanicals and the pace of a Zanzibar spa ritual.",
+  "notice": "ZURÉA and Aureva Zanzibar Resort are fictional. I developed the brand identity, packaging concepts and storefront experience. The packaging visuals are generated, and the store does not take orders or payments.",
+  "liveUrl": "https://evelin333-art.github.io/zurea-tanzanian-botanics/",
+  "sections": [
+    {
+      "h": "Brand identity",
+      "v": "zurea-identity",
+      "p": "The botanical emblem and spaced serif wordmark sit alongside muted olive, warm ivory and gold. The editorial imagery connects ingredients such as baobab, moringa and Zanzibar clove with the resort’s spa setting."
+    },
+    {
+      "h": "Product packaging",
+      "v": "zurea-products",
+      "p": "The visual range covers 16 concepts across face, body, hands and lips, and bath. Amber glass, gold closures and restrained labels connect the collection across dropper bottles, jars, tubes and pump dispensers."
+    },
+    {
+      "h": "Website development",
+      "v": "tiles",
+      "p": "I designed the responsive storefront experience. The demo uses React and TypeScript and one catalogue for browsing, product details and the shopping bag.",
+      "list": [
+        "Responsive design: The catalogue moves from one column on phones to two on wider screens and three on desktop. Navigation and the product detail views adapt to smaller screens.",
+        "Product discovery: Search by name, ingredient or category, combine category, botanical and size filters, and sort by featured order or product name.",
+        "Demonstration shopping bag: Add products, adjust quantities or remove items in the bag drawer. Selections persist in the browser, and checkout ends with a demo preview."
+      ]
+    }
+  ]
+}
+];
+
+const ZUREA_PRODUCTS = [
+  [
+    "Baobab Facial Oil",
+    "01-baobab-facial-oil_270faf36.jpg"
+  ],
+  [
+    "Moringa Body Cream",
+    "02-moringa-body-cream_1468886a.jpg"
+  ],
+  [
+    "Coconut Body Scrub",
+    "03-coconut-body-scrub_da297bd3.jpg"
+  ],
+  [
+    "Zanzibar Clove Body Oil",
+    "04-zanzibar-clove-body-oil_c5f0022c.jpg"
+  ],
+  [
+    "Botanical Cleansing Balm",
+    "05-botanical-cleansing-balm_e310f035.jpg"
+  ],
+  [
+    "Moringa Facial Serum",
+    "06-moringa-facial-serum_6f934350.jpg"
+  ],
+  [
+    "Baobab Night Cream",
+    "07-baobab-night-cream_14bfa887.jpg"
+  ],
+  [
+    "Aloe Vera Facial Gel",
+    "08-aloe-vera-facial-gel_bcde763a.jpg"
+  ],
+  [
+    "Coconut & Vanilla Body Butter",
+    "09-coconut-and-vanilla-body-butter_576cfcb4.jpg"
+  ],
+  [
+    "Zanzibar Coffee Body Scrub",
+    "10-zanzibar-coffee-body-scrub_129dc402.jpg"
+  ],
+  [
+    "Hibiscus Facial Mask",
+    "11-hibiscus-facial-mask_3bef2a58.jpg"
+  ],
+  [
+    "Baobab & Shea Hand Cream",
+    "12-baobab-and-shea-hand-cream_cc88f09e.jpg"
+  ],
+  [
+    "Hydrating Facial Mist",
+    "13-hydrating-facial-mist_a52fdc0d.jpg"
+  ],
+  [
+    "Coconut Lip Balm",
+    "14-coconut-lip-balm_b4cd4368.jpg"
+  ],
+  [
+    "Zanzibar Spice Bath Salts",
+    "15-zanzibar-spice-bath-salts_b85a23ec.jpg"
+  ],
+  [
+    "Moringa & Coconut Body Wash",
+    "16-moringa-and-coconut-body-wash_d214649c.jpg"
+  ]
+];
+
+/* ============ Code below: only edit if you’re comfortable ============ */
+const $ = s => document.querySelector(s);
+const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const projectOrder = ["golden-mess", "zurea", "zanzibar-resort", "social-campaign"];
+PROJECTS.sort((a, b) => projectOrder.indexOf(a.id) - projectOrder.indexOf(b.id));
+const byId = new Map(PROJECTS.map(p => [p.id, p]));
+const label = {"social-campaign":"Maple Moss","golden-mess":"Golden Mess","zurea":"ZURÉA","zanzibar-resort":"Solea Zanzibar"};
+const ARROW = '<svg viewBox="0 0 20 12" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M0 6h18M13 1l5 5-5 5"/></svg>';
+
+/* mockup pieces */
+const IC = '<svg viewBox="0 0 24 24"><path d="M12 21s-7-4.6-9.3-9A5.3 5.3 0 0 1 12 6a5.3 5.3 0 0 1 9.3 6c-2.3 4.4-9.3 9-9.3 9z"/></svg><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg><svg viewBox="0 0 24 24"><path d="M21 3 3 10l7 3 3 7z"/></svg>';
+const bookmark = '<svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg>';
+const artKickers = ["The Slow Hour", "The Slow Hour", "Stories · The Slow Hour"];
+const postCaptions = ["Weekday afternoons are for slow hours.", "Start with a page or a pencil.", "Pick your afternoon ritual."];
+const ART = [
+  '<p class="t">Take your<br>slow hour.</p><p class="art-note">A coffee. A chapter. An hour to yourself.</p>',
+  '<small>1 / 4</small><p class="t">Four ways to spend a slow hour.</p><ul><li>Read</li><li>Sketch</li><li>Plan your week</li><li>Do nothing at all</li></ul><span class="dots"><i class="on"></i><i></i><i></i><i></i></span>',
+  '<p class="t">What would you do with a slow hour?</p><div class="poll"><b>Read</b><b>Catch up with a friend</b><b>Work in peace</b></div>'
+];
+const slowHourPhoto = '<img class="slow-hour-photo" src="images/maple-slow-hour.webp" width="624" height="624" loading="lazy" decoding="async" alt="Flat white in a ceramic cup beside an open book on a window-lit oak café table.">';
+const cafePostPhotos = [
+  slowHourPhoto,
+  '<img class="cafe-post-photo" src="images/maple-cafe-interior.webp" width="620" height="620" loading="lazy" decoding="async" alt="">',
+  '<img class="cafe-post-photo" src="images/maple-flat-white-pour.webp" width="620" height="620" loading="lazy" decoding="async" alt="">'
+];
+const phone = (i, cls = "") => `
+  <div class="ph ${cls}"><div class="scr">
+    <div class="hd"><span class="cafe-avatar" aria-hidden="true"><em>M</em></span><div><b>mapleandmoss.example</b><small>Maple Moss Café</small></div></div>
+    <div class="art a${i + 1}">${cafePostPhotos[i]}<span class="art-kicker">${artKickers[i]}</span>${ART[i]}</div>
+    <div class="ft">${IC}${bookmark}</div>
+    <p class="insta-caption">${postCaptions[i]}</p>
+  </div></div>`;
+const resortScenes = {
+  villa:["villa", "A timber and pale stone villa with a private infinity pool overlooking turquoise water."],
+  bath:["bath", "A sculptural outdoor bathtub on a timber terrace surrounded by tropical planting."],
+  wellness:["wellness", "An open-air wellness pavilion with timber screens and cream linens."],
+  dining:["dining", "A seasonal meal served on ceramics in an open-air coastal restaurant."]
+};
+function resortImage(scene) {
+  const [file, alt] = resortScenes[scene];
+  return `<img src="images/zanzibar-${file}.webp" width="620" height="620" loading="lazy" decoding="async" alt="${alt}">`;
+}
+function resortVisual(cover = false) {
+  return `<div class="vis resort-visual${cover ? " resort-cover" : ""}">${resortImage("villa")}
+    <div class="resort-lockup"><small>Zanzibar · Indian Ocean</small><b>Solea Zanzibar</b><em>Stay close to nature.</em></div>
+  </div>`;
+}
+function resortGallery() {
+  return `<div class="resort-gallery">
+    <figure>${resortImage("bath")}<figcaption>Private bathing terrace</figcaption></figure>
+    <figure>${resortImage("wellness")}<figcaption>Open-air wellness pavilion</figcaption></figure>
+    <figure>${resortImage("dining")}<figcaption>Seasonal coastal dining</figcaption></figure>
+  </div>`;
+}
+function resortAds() {
+  const frames = (scenes, labels) => `<div class="resort-frames">${scenes.map((scene,i) => `<div>${resortImage(scene)}<span>${labels[i]}</span></div>`).join("")}</div>`;
+  return `<div class="resort-ads">
+    <figure><div class="resort-ad">
+      <div class="resort-ad-head"><b>Solea Zanzibar</b> · Sponsored</div>
+      ${frames(["villa","wellness","dining"], ["0–5 s","5–10 s","10–15 s"])}
+      <div class="resort-ad-body"><b>Stay close to nature.</b><small>Explore the stay →</small></div>
+    </div><figcaption>Instagram Reel storyboard · discovery</figcaption></figure>
+    <figure><div class="resort-ad">
+      <div class="resort-ad-head"><b>Solea Zanzibar</b> · Sponsored</div>
+      ${frames(["bath","wellness","dining"], ["Stay","Restore","Dine"])}
+      <div class="resort-ad-body"><b>Make time for Zanzibar.</b><small>Explore the stay →</small></div>
+    </div><figcaption>Instagram carousel preview · consideration</figcaption></figure>
+    <figure><div class="resort-ad">
+      <div class="resort-ad-head"><b>Sponsored</b> · zanzibarretreat.example</div>
+      <div class="resort-ad-body"><b class="resort-search-title">Boutique Zanzibar Retreat | Private Villas on the Coast</b><p>Oceanfront villas, open-air wellness and seasonal dining. Enquire about a stay.</p><small>Explore the Villas · Wellness &amp; Dining</small></div>
+    </div><figcaption>Google Search ad mockup · high intent</figcaption></figure>
+    <figure><div class="resort-ad">
+      <div class="resort-ad-head"><b>Solea Zanzibar</b> · Villas &nbsp; Wellness &nbsp; Dining</div>
+      ${resortImage("villa")}
+      <div class="resort-ad-body"><b>Solea Zanzibar</b><p>Private villas, open-air wellness and seasonal dining on the Zanzibar coast.</p><small>Enquire about a stay →</small></div>
+    </div><figcaption>Landing-page preview · enquiry</figcaption></figure>
+  </div>`;
+}
+
+const MOCK = {
+  "golden-mess": (cls) => `<img src="golden-mess-espresso${cls === "golden-mess-case" ? "-case" : ""}.jpg" width="1402" height="1122" alt="" loading="lazy" decoding="async">`,
+  "social-campaign": () => `<div class="stage v-soc">${phone(0,"p1")}${phone(1,"p2")}${phone(2,"p3")}</div>`,
+
+};
+const visualDescriptions = {
+  "golden-mess": "Golden Mess, brand in development. An illustrative Champagne Atelier stationery composition with an ivory card with espresso and bronze serif lettering, a taupe card with fine gold arches, fine foil rules and layered vellum.",
+  "social-campaign": "Instagram campaign mockups for The Slow Hour, featuring a flat white and open book on a window-lit café table.",
+
+};
+const vis = (p, cls = "") => `<div class="vis ${cls}" style="--t1:${p.tint}" role="img" aria-label="${visualDescriptions[p.id] || `Preview of the ${p.title} concept exercise`}">${p.photo ? `<img src="${p.photo}" alt="" loading="lazy">` : MOCK[p.id](cls)}</div>`;
+
+/* home page */
+$("#who").textContent = SITE.who;
+$("#name").textContent = SITE.name;
+$("#headline").textContent = SITE.headline;
+$("#intro").textContent = SITE.intro;
+$("#focus").innerHTML = '<h2 class="sr-only">What I focus on</h2>' + SITE.focus.map(f => `<article class="panel ${f.dark ? "dk" : "lt"}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${f.i}"/></svg><h3>${f.n}</h3><p>${f.d}</p></article>`).join("");
+$("#now").innerHTML = SITE.now.map(([a, b]) => `<li><b>${a}</b><span>${b}</span></li>`).join("");
+$("#aboutText").innerHTML = SITE.about.map((t, i) => `<p class="${i ? "" : "big"}">${t}</p>`).join("");
+$("#quote").innerHTML = SITE.quote;
+
+function spaceSealWords() {
+  const words = [...document.querySelectorAll(".seal textPath")];
+  const widths = words.map((word, index) => word.getComputedTextLength() / (index === 0 ? 43 : 51));
+  if (widths.some(width => width <= 0)) return;
+
+  // Match the clear arc between neighboring words, accounting for their different lengths.
+  const fullCircle = 2 * Math.PI;
+  const gap = (fullCircle - widths.reduce((sum, width) => sum + width, 0)) / words.length;
+  let end = widths[0] / 2;
+  const dots = [];
+  words.forEach((word, index) => {
+    if (index > 0) {
+      const center = end + gap + widths[index] / 2;
+      word.setAttribute("startOffset", (100 * (1 - center / fullCircle)).toFixed(4) + "%");
+      end = center + widths[index] / 2;
+    }
+    const angle = end + gap / 2;
+    const x = 60 + 46 * Math.sin(angle);
+    const y = 60 - 46 * Math.cos(angle);
+    dots.push("M" + x.toFixed(2) + " " + y.toFixed(2) + "h.01");
+  });
+  $(".seal-separators").setAttribute("d", dots.join(""));
+}
+spaceSealWords();
+document.fonts?.ready.then(spaceSealWords);
+$("#done").innerHTML = SITE.done.map(s => `<div class="row"><div><h4>${s.n}</h4><p>${s.d}</p></div><div class="tags">${s.u.map(id => `<a href="#${id}">${label[id]}</a>`).join("")}${s.extra ? `<span>${s.extra}</span>` : ""}</div></div>`).join("");
+$("#learn").innerHTML = SITE.learn.map(s => `<div class="row"><div><h4>${s.n}</h4><p>${s.d}</p></div></div>`).join("");
+const casePhotos = {
+  "social-campaign": [
+    ["maple-cafe-interior", "An open book and a coffee on a wooden table beside the café window."],
+    ["maple-flat-white-pour", "A barista pours steamed milk into a ceramic cup at the café counter."]
+  ],
+
+};
+function zureaCover(cover = false) {
+  return `<div class="vis zurea-cover${cover ? " zurea-card" : ""}">
+    <img src="${ZUREA_PRODUCTS[0][1]}" alt="ZURÉA Baobab Facial Oil packaging concept" ${cover ? 'loading="lazy"' : ''} decoding="async">
+  </div>`;
+}
+function zureaGallery(items, classes = "") {
+  return `<div class="zurea-gallery ${classes}">${items.map(([caption, file, alt = ""]) => `
+    <figure><img src="${file}" alt="${alt}" loading="lazy" decoding="async"><figcaption>${caption}</figcaption></figure>
+  `).join("")}</div>`;
+}
+function cardVisual(project) {
+  if (project.id === "zurea") return zureaCover(true);
+  if (project.id === "zanzibar-resort") return resortVisual(true);
+  const photos = casePhotos[project.id];
+  if (!photos) return vis(project);
+  const [[file, alt]] = photos;
+  return `<div class="vis card-visual" style="--t1:${project.tint}">
+    <img src="images/${file}.webp" width="620" height="620" loading="lazy" decoding="async" alt="${alt}">
+    ${vis(project)}
+  </div>`;
+}
+const card = p => `<article class="proj rv${p.id === "golden-mess" ? " golden-mess-card" : ""}">${cardVisual(p)}<div class="info"><span class="badge ${p.real ? "live" : ""}">${p.badge}</span><h3><a href="#${p.id}">${p.title}</a></h3><p class="sub">${p.sub}</p><p>${p.blurb}</p><ul class="chips">${p.tags.map(t => `<li>${t}</li>`).join("")}</ul><span class="go">Read the case study</span></div></article>`;
+$("#cards").innerHTML = PROJECTS.filter(p => !p.real).map(card).join("");
+$("#real").innerHTML = PROJECTS.filter(p => p.real).map(card).join("");
+$("#foot").textContent = "© " + new Date().getFullYear() + " " + SITE.name + " · Digital marketing & creative portfolio";
+
+/* approach steps */
+$("#tabs").innerHTML = SITE.approach.map((a, i) => `<button type="button" aria-pressed="${i === 0}" data-i="${i}"><i></i>${a.n}</button>`).join("");
+function showStep(i) {
+  const a = SITE.approach[i];
+  document.querySelectorAll("#tabs button").forEach((b, j) => b.setAttribute("aria-pressed", j === i));
+  const pn = $("#apanel");
+  pn.style.animation = "none"; pn.offsetHeight; pn.style.animation = "";
+  pn.innerHTML = `<div><span class="n">${a.n}</span><h3>${a.h}</h3></div><div><p>${a.p}</p><p class="ex">${a.e}</p></div>`;
+}
+$("#tabs").addEventListener("click", e => { const b = e.target.closest("button"); if (b) showStep(+b.dataset.i); });
+showStep(0);
+
+/* case study pages */
+function caseVisual(project) {
+  if (project.id === "zurea") return zureaCover();
+  if (project.id === "golden-mess") return `<div class="rv">${vis(project, "golden-mess-case")}</div>`;
+  if (project.id === "zanzibar-resort") return `<div class="rv">${resortVisual()}</div>`;
+  const photos = casePhotos[project.id];
+  if (!photos) return `<div class="rv">${vis(project)}</div>`;
+  const [scene, detail] = photos.map(([file, alt], i) => `
+    <figure class="case-photo ${i === 0 ? "scene" : "detail"}">
+      <img src="images/${file}.webp" width="620" height="620" loading="lazy" decoding="async" alt="${alt}">
+    </figure>`);
+  return `<div class="case-visual ${project.id} rv">${scene}${detail}${vis(project)}</div>`;
+}
+
+function renderCase(c) {
+  const next = PROJECTS[(PROJECTS.indexOf(c) + 1) % PROJECTS.length];
+  const li = s => s.list ? `<ul class="pl">${s.list.map(x => `<li>${x}</li>`).join("")}</ul>` : "";
+  const sec = s => {
+    const v = s.v || "";
+    let b = s.p ? `<p class="${v === "big" ? "bigp" : ""}">${s.p}</p>` : "";
+    if (v === "tiles") b += `<div class="tiles">${s.list.map(x => { const k = x.indexOf(": "); const head = k > 0 && k < 40 ? `<b>${x.slice(0, k)}</b>${x.slice(k + 2)}` : x; return `<div class="tile">${head}</div>`; }).join("")}</div>`;
+    else if (v === "phones") b += `<div class="phones">${s.cards.map((k, i) => `<figure class="pf rv"><div class="pbox" ${i === 0 ? 'role="img" aria-label="The Slow Hour Instagram mockup with a flat white beside an open book on a window-lit oak café table."' : 'aria-hidden="true"'} style="--t1:${c.tint}"><div class="stage">${phone(i)}</div></div><figcaption><b>${k.t}</b>${k.x}</figcaption></figure>`).join("")}</div>`;
+    else if (v === "pal") b += `<div class="pal">${c.pal.map(([n, h]) => `<div><i style="background:${h}"></i><span>${n}<em>${h}</em></span></div>`).join("")}</div>`;
+    else if (v === "resort-gallery") b += resortGallery();
+    else if (v === "resort-ads") b += resortAds();
+    else if (v === "zurea-identity") b += zureaGallery([
+      ["Botanical emblem and wordmark", "wordmark.svg", "ZURÉA Tanzanian Botanics"],
+      ["Ingredient-led editorial imagery", "tanzanian-botanics.jpg", "Tanzanian botanicals used as inspiration for ZURÉA"],
+      ["Aureva Zanzibar Resort spa concept", "aureva-spa.jpg", "Editorial image of the Aureva spa setting"]
+    ], "zurea-identity");
+    else if (v === "zurea-products") b += zureaGallery(ZUREA_PRODUCTS);
+    else if (v === "gm-preview") b += `<figure class="gm-site-excerpt"><img src="images/golden-mess-homepage-excerpt.png" alt="Selected Golden Mess mobile homepage showing the wordmark, brand introduction and winking heroine." loading="lazy" decoding="async"><figcaption>Golden Mess mobile homepage · selected still</figcaption></figure>`;
+    else b += li(s);
+    return `<section class="cs${["phones", "resort-gallery", "resort-ads", "zurea-identity", "zurea-products"].includes(v) ? " cs-gallery" : ""}${v === "gm-preview" ? " cs-excerpt" : ""}"><h2>${s.h}</h2><div class="body">${b}</div></section>`;
+  };
+  const isGoldenMess = c.id === "golden-mess";
+  const opening = isGoldenMess ? `<section class="golden-mess-teaser" aria-labelledby="golden-mess-reveal">
+    <div class="gm-teaser-copy">
+      <h2 id="golden-mess-reveal">Champagne <em>Atelier</em></h2>
+      <p>The wordmark and stationery pair an ivory base with espresso lettering, bronze and fine gold rules.</p>
+    </div>
+    ${caseVisual(c)}
+    <details class="gm-stationery">
+      <summary>Take a closer look at the stationery</summary>
+      <div class="gm-stationery-detail">
+        <img src="golden-mess-espresso.jpg" width="1402" height="1122" loading="lazy" decoding="async" alt="Golden Mess stationery with layered ivory and taupe papers and fine gold arches.">
+        <p>The thin foil lines and layered papers are an early direction for how Golden Mess might feel in print.</p>
+      </div>
+    </details>
+  </section>` : "";
+  $("#case").innerHTML = `<div class="wrap${c.id === "golden-mess" ? " golden-mess-editorial" : ""}"><a class="back" href="#projects">← Back to projects</a><br><span class="badge ${c.real ? "live" : ""}">${c.badge}</span><p class="eyebrow">${c.sub}</p><h1 style="margin-top:.6rem">${c.title}</h1>${opening}<p class="lead">${c.lead}</p><div class="notice">${c.notice}</div>${c.liveUrl ? `<p class="zurea-live"><a class="btn" href="${c.liveUrl}">Open storefront demo</a></p>` : ""}${isGoldenMess ? "" : caseVisual(c)}${c.sections.map(sec).join("")}<div class="next"><a class="btn ghost" href="#${next.id}">Next: ${next.title} ${ARROW}</a><a class="btn" href="#projects">All projects ${ARROW}</a></div></div>`;
+  document.title = c.title + " | " + SITE.name;
+  reveal($("#case"));
+}
+
+/* gentle reveal on scroll (content stays readable if this never runs) */
+function reveal(root) {
+  const els = root.querySelectorAll(".rv:not(.in)");
+  if (reduce || !("IntersectionObserver" in window)) { els.forEach(e => e.classList.add("in")); return; }
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), { threshold: .05, rootMargin: "0px 0px -4% 0px" });
+  els.forEach(e => io.observe(e));
+}
+reveal(document);
+
+/* simple router: #project-id shows a case study, anything else shows the home page */
+let started = false;
+function route() {
+  const h = location.hash.slice(1);
+  const c = byId.get(h);
+  $("#home").hidden = !!c; $("#case").hidden = !c;
+  if (c) { renderCase(c); window.scrollTo({top: 0, behavior: "instant"}); return; }
+  document.title = SITE.name + " | " + SITE.headline;
+  const el = h && document.getElementById(h);
+  if (el) el.scrollIntoView(); else if (started) window.scrollTo(0, 0);
+  started = true;
+}
+addEventListener("hashchange", route);
+route();
+$(".skip").addEventListener("click", event => {
+  event.preventDefault();
+  const content = $("main:not([hidden])");
+  content.focus({preventScroll: true});
+  content.scrollIntoView({behavior: "instant"});
+});
+</script>
+</body>
+</html>
