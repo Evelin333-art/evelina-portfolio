@@ -199,6 +199,12 @@ h2+.lede{margin-top:1.25rem}
 .featured .chips li{border-color:#6a5a45}
 .featured .go{color:var(--champ-dark)}
 .featured .vis{aspect-ratio:4/3}
+.featured .golden-mess-card{background:linear-gradient(130deg,#fff8ed,#f2dfcd);color:var(--espresso);border:1px solid #e4c5a8}
+.featured .golden-mess-card .sub{color:var(--mute)}
+.featured .golden-mess-card .badge{background:#f1dcc1;border-color:#d7b68c;color:var(--champ-ink)}
+.featured .golden-mess-card .chips li{border-color:#d3ad85}
+.featured .golden-mess-card .go{color:var(--champ-ink)}
+.featured .golden-mess-card:focus-within .vis{outline-color:var(--champ-ink)}
 .concepts{margin-top:clamp(4.5rem,9vw,7rem)}
 .concepts .list{margin-top:3rem}
 .badge.live{background:var(--champ-dark);border-color:var(--champ-dark);color:var(--black)}
@@ -368,6 +374,20 @@ footer .linkedin-link:focus-visible{outline-color:var(--champ-dark)}
 .case h1{font-size:clamp(2.8rem,8vw,6rem);margin-bottom:1.25rem;letter-spacing:-.02em}
 .lead{font:500 clamp(1.3rem,2.4vw,1.7rem)/1.35 var(--serif);color:var(--mute);max-width:42rem}
 .notice{border:1px solid var(--champ);background:var(--cream);padding:1.1rem 1.4rem;margin:2rem 0 2.75rem;max-width:46rem;font-size:.98rem}
+.case:has(.golden-mess-editorial){padding-block:clamp(1.75rem,4vw,3rem) clamp(2.5rem,5vw,4rem)}
+.golden-mess-editorial .back{margin-bottom:1rem}
+.golden-mess-editorial h1{margin-bottom:.75rem}
+.golden-mess-editorial .notice{margin:1rem 0 1.4rem;padding:.85rem 1.1rem;background:#f6e8dc;border-color:#dab3a7}
+.golden-mess-editorial .golden-mess-case{aspect-ratio:1.55}
+.golden-mess-editorial .cs{margin-top:1.65rem;padding-block:1.65rem 0;gap:.65rem 2.5rem;border-top-color:#ddc1ad}
+.golden-mess-editorial .tile{background:#fbf2e8}
+.golden-mess-editorial .next{margin-top:2rem;padding-top:1.35rem;border-top-color:#ddc1ad}
+@media(min-width:860px){
+  .golden-mess-editorial .cs{grid-template-columns:1fr 2.15fr}
+  .golden-mess-editorial .tiles{grid-template-columns:repeat(6,minmax(0,1fr));margin-top:0}
+  .golden-mess-editorial .tile{grid-column:span 2}
+}
+@media(max-width:560px){.golden-mess-editorial .golden-mess-case{aspect-ratio:1.23}}
 .case-visual{display:grid;grid-template-columns:1.7fr 1fr;grid-template-areas:"scene detail" "mock mock";gap:.65rem}
 .case-visual .vis{grid-area:mock}
 .case-photo{margin:0;position:relative;overflow:hidden;aspect-ratio:1.45;background:var(--cream)}
@@ -433,6 +453,133 @@ th{font:400 .7rem var(--sans);letter-spacing:.18em;text-transform:uppercase;colo
 [hidden]{display:none!important}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;translate:none}.stage>*{translate:none}}
 
+/* Golden Mess project palette */
+.golden-mess-card,.case:has(.golden-mess-editorial){
+  --gm-ink:#ddd0bf;
+  --gm-panel:#ede4d7;
+  --gm-ivory:var(--espresso);
+  --gm-muted:#514438;
+  --gm-gold:#705431;
+  --gm-border:#af9980;
+}
+.featured .golden-mess-card{
+  background:var(--gm-ink);color:var(--gm-ivory);
+  border:1px solid var(--gm-border);
+  padding:clamp(1.4rem,3.8vw,3.4rem);
+}
+.featured .golden-mess-card h3{font-size:clamp(2.9rem,5vw,4.75rem)}
+.featured .golden-mess-card .sub{color:var(--gm-muted)}
+.featured .golden-mess-card .badge,.golden-mess-editorial .badge.live{
+  background:transparent;border-color:var(--gm-border);color:var(--gm-gold);
+}
+.featured .golden-mess-card .chips li{border-color:var(--gm-border)}
+.featured .golden-mess-card .go,.golden-mess-editorial .back,.golden-mess-editorial .eyebrow{
+  color:var(--gm-gold);
+}
+.featured .golden-mess-card:focus-within .vis,.golden-mess-editorial :focus-visible{
+  outline-color:var(--gm-gold);
+}
+.golden-mess-card .vis,.golden-mess-editorial .golden-mess-case{
+  border:1px solid var(--gm-border);
+}
+.case:has(.golden-mess-editorial){
+  background:var(--gm-ink);color:var(--gm-ivory);
+}
+.golden-mess-editorial .lead{color:var(--gm-muted)}
+.golden-mess-editorial .notice,.golden-mess-editorial .tile{
+  background:var(--gm-panel);border-color:var(--gm-border);
+}
+.golden-mess-editorial .tile:hover{background:#f0e9df}
+.golden-mess-editorial .cs,.golden-mess-editorial .next,.golden-mess-editorial .tiles{
+  border-color:var(--gm-border);
+}
+.golden-mess-editorial .tiles{background:var(--gm-border)}
+.golden-mess-editorial .tile b{color:var(--gm-gold)}
+.golden-mess-editorial .next .btn{
+  background:var(--gm-gold);border-color:var(--gm-gold);color:#fff8ee;
+}
+.golden-mess-editorial .next .btn.ghost{
+  background:transparent;border-color:var(--gm-border);color:var(--gm-ivory);
+}
+.golden-mess-editorial .next .btn:hover{background:var(--espresso);color:var(--ivory)}
+
+.golden-mess-editorial .golden-mess-teaser{
+  display:grid;
+  grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);
+  align-items:center;
+  border:1px solid var(--gm-border);
+  background:linear-gradient(115deg,#efe5d5,#e6d7c1);
+  margin:1.25rem 0 1.7rem;
+}
+.gm-teaser-copy{
+  position:relative;
+  isolation:isolate;
+  overflow:hidden;
+  display:grid;
+  gap:.85rem;
+  padding:clamp(1.5rem,4vw,3.5rem);
+}
+.gm-teaser-copy::before{
+  content:"";
+  position:absolute;
+  z-index:-1;
+  width:clamp(10rem,20vw,18rem);
+  aspect-ratio:1;
+  inset:auto -4.5rem -7rem auto;
+  border:1px solid #ad905f;
+  border-radius:50%;
+  box-shadow:0 0 0 8px #e9ddcc,0 0 0 9px #b49a72,0 0 0 16px #e9ddcc,0 0 0 17px #c5ad86;
+  pointer-events:none;
+}
+.gm-teaser-copy::after{
+  content:"";
+  display:block;
+  width:clamp(3.5rem,10vw,6.5rem);
+  height:1px;
+  margin-top:.35rem;
+  background:linear-gradient(90deg,#8e713e,#c6a66b,#a4854d);
+}
+.golden-mess-editorial .golden-mess-teaser h2{
+  margin:0;
+  font-size:clamp(2.25rem,4.5vw,4.2rem);
+  line-height:.97;
+}
+.golden-mess-teaser h2 em{display:block;color:var(--gm-gold);font-weight:500}
+.gm-teaser-copy p{margin:0;color:var(--gm-muted)}
+.golden-mess-teaser .golden-mess-case{
+  aspect-ratio:1.25;
+  border:0;
+  border-left:1px solid var(--gm-border);
+}
+@media(max-width:760px){
+  .golden-mess-editorial .golden-mess-teaser{grid-template-columns:1fr}
+  .golden-mess-teaser .golden-mess-case{border:0;border-top:1px solid var(--gm-border)}
+}
+
+.gm-teaser-copy::after{
+  background:linear-gradient(95deg,#8e713e 15%,#c6a66b 39%,#fff5da 50%,#a4854d 66%);
+  background-size:250% 100%;
+  animation:gm-foil-shimmer 2.6s ease-out .35s 1 both;
+}
+@keyframes gm-foil-shimmer{from{background-position:100% 0}to{background-position:0 0}}
+.gm-stationery{grid-column:1/-1;border-top:1px solid var(--gm-border)}
+.gm-stationery summary{
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  min-height:3rem;padding:.8rem clamp(1.5rem,4vw,3.5rem);
+  color:var(--gm-gold);cursor:pointer;font-weight:500;list-style:none;
+}
+.gm-stationery summary::-webkit-details-marker{display:none}
+.gm-stationery summary::after{content:"+";font-size:1.4rem;line-height:1}
+.gm-stationery[open] summary::after{content:"−"}
+.gm-stationery summary:hover{background:#f2e9dc}
+.gm-stationery-detail{
+  display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;
+  gap:1rem 2rem;padding:0 clamp(1.5rem,4vw,3.5rem) 1.5rem;
+}
+.gm-stationery-detail img{display:block;width:100%;height:auto;border:1px solid var(--gm-border)}
+.gm-stationery-detail p{max-width:28ch;margin:0;color:var(--gm-muted)}
+@media(max-width:760px){.gm-stationery-detail{grid-template-columns:1fr}}
+
 /* Portfolio spacing and layout */
 body{font-weight:400;line-height:1.62}
 section{padding-block:clamp(2.75rem,6vw,5rem)}
@@ -480,7 +627,7 @@ section{padding-block:clamp(2.75rem,6vw,5rem)}
 .apanel{gap:.7rem 2rem}
 .apanel .n{font-size:clamp(2rem,4vw,3.5rem)}
 .apanel p:first-child{margin-top:0}
-.case{padding-block:clamp(1.65rem,4vw,3rem)}
+.case,.case:has(.golden-mess-editorial){padding-block:clamp(1.65rem,4vw,3rem)}
 .case .back{margin-bottom:.85rem}
 .case .badge{margin-bottom:.55rem}
 .case .eyebrow{margin-block:.45rem}
@@ -488,10 +635,10 @@ section{padding-block:clamp(2.75rem,6vw,5rem)}
 .case .lead{margin:.6rem 0}
 .case .notice{margin:.9rem 0 1.25rem;padding:.7rem 1rem}
 .zurea-live{margin:.6rem 0 1.15rem}
-.cs{grid-template-columns:minmax(0,1fr);gap:.55rem 2rem;margin-top:1.35rem;padding-block:1.3rem 0}
+.cs,.golden-mess-editorial .cs{grid-template-columns:minmax(0,1fr);gap:.55rem 2rem;margin-top:1.35rem;padding-block:1.3rem 0}
 .cs .body>p:first-child{margin-top:0}
-.cs .tiles{display:flex;flex-wrap:wrap;gap:1px;margin-top:.8rem}
-.cs .tile{flex:1 1 12rem;padding:.85rem 1rem}
+.cs .tiles,.golden-mess-editorial .tiles{display:flex;flex-wrap:wrap;gap:1px;margin-top:.8rem}
+.cs .tile,.golden-mess-editorial .tile{flex:1 1 12rem;padding:.85rem 1rem}
 .cs-gallery .body>p{max-width:68ch}
 .phones{grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(.8rem,2vw,1.4rem);margin-top:.75rem}
 .pbox{aspect-ratio:1/1.42}
@@ -503,14 +650,21 @@ section{padding-block:clamp(2.75rem,6vw,5rem)}
 .zurea-identity figure:first-child{grid-column:auto}
 .zurea-identity figure:first-child img{aspect-ratio:4/3}
 .case .next{margin-top:1.75rem;padding-top:1.1rem}
+.golden-mess-editorial .golden-mess-teaser{margin-block:.7rem 1.1rem}
+.gm-site-excerpt{margin:.8rem 0 0;width:min(100%,22rem)}
+.gm-site-excerpt img{display:block;width:100%;height:auto;border:1px solid var(--gm-border)}
+.gm-site-excerpt .gm-stationery-crop{box-sizing:content-box;width:calc(100% - 2px);aspect-ratio:430/932;object-fit:cover;object-position:right center}
+.gm-site-excerpt figcaption{color:var(--gm-muted);font-size:.85rem;margin-top:.4rem}
 footer{padding-block:1.25rem}
 @media(min-width:700px){
   .hero .wrap,.featured .proj{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
   .concepts .list{grid-template-columns:repeat(3,minmax(0,1fr))}
   .zurea-gallery:not(.zurea-identity){grid-template-columns:repeat(4,minmax(0,1fr))}
+  .cs-excerpt .body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1.2rem}
+  .cs-excerpt .gm-site-excerpt{margin:0}
 }
 @media(min-width:1000px){
-  .cs:not(.cs-gallery){grid-template-columns:minmax(0,1fr) minmax(0,2.75fr)}
+  .cs:not(.cs-gallery),.golden-mess-editorial .cs:not(.cs-gallery){grid-template-columns:minmax(0,1fr) minmax(0,2.75fr)}
   .case>.wrap>.vis.zurea-cover{aspect-ratio:2.2}
 }
 @media(max-width:699px){
@@ -589,7 +743,8 @@ footer{padding-block:1.25rem}
   <section id="projects"><div class="wrap">
     <p class="eyebrow">Selected work</p>
     <h2>My <em>projects</em></h2>
-    <p class="lede">Three fictional concepts spanning skincare e-commerce, hospitality and café marketing.</p>
+    <p class="lede">An independent brand in development and three fictional concepts spanning skincare e-commerce, hospitality and café marketing.</p>
+    <div class="featured"><div class="sub-h"><h3>Independent brand</h3></div><div id="real"></div></div>
     <div class="concepts"><div class="sub-h"><h3>Fictional concepts</h3></div><div class="list" id="cards"></div></div>
   </div></section>
 
@@ -632,18 +787,18 @@ const SITE = {
     {n:"Brand and creativity", d:"Shaping a clear look, voice and idea that can travel across every platform.", dark:false, i:"M9 12a5 5 0 1 0 10 0 5 5 0 0 0-10 0zM3 12a5 5 0 1 0 10 0 5 5 0 0 0-10 0z"},
     {n:"Search and social", d:"Planning content and SEO so the right people can find it, and want to stay.", dark:true, i:"M3 19l6-7 4 4 8-10M16 6h5v5"}
   ],
-  now: [["Based in","London"],["Ongoing studies","Digital Marketing, Social Media & AI · Intech Centre"]],
+  now: [["Based in","London"],["Independent work","Founder of Golden Mess"],["Ongoing studies","Digital Marketing, Social Media & AI · Intech Centre"]],
   about: [
-    "I’m Evelina, a London-based independent creative professional. My work spans brand strategy, website design and digital marketing.",
+    "I’m Evelina, a London-based independent creative professional and the founder of Golden Mess, a lifestyle brand I’m developing. My work spans brand strategy, website design and digital marketing.",
     "I use audience research and search intent to guide creative decisions, from a brand’s tone of voice to how a website helps someone find what they came for. I use AI to explore ideas and speed up prototyping. I review its output for accuracy, consistency and fit with the brief.",
     "I’m currently studying Digital Marketing, Social Media & AI at Intech Centre. I’m interested in creative and digital marketing collaborations, especially in lifestyle, beauty and hospitality."
   ],
   quote: "Start with what people need. <em>Make it worth their attention.</em>",
   done: [
-    {n:"Brand development and creative direction", d:"Positioning, tone of voice, visual identity and art direction.", u:["zurea","zanzibar-resort"]},
-    {n:"Website design and development", d:"Responsive page design, product discovery and enquiry journeys.", u:["zurea","zanzibar-resort"]},
+    {n:"Brand development and creative direction", d:"Positioning, tone of voice, visual identity and art direction.", u:["golden-mess","zurea","zanzibar-resort"]},
+    {n:"Website design and development", d:"Responsive page design, product discovery and enquiry journeys.", u:["golden-mess","zurea","zanzibar-resort"]},
     {n:"Digital marketing strategy", d:"Audience research, search intent, channel planning and measurement design.", u:["social-campaign","zanzibar-resort"]},
-    {n:"Content and AI-assisted production", d:"Content pillars, campaign mockups and rapid visual exploration with hands-on review.", u:["social-campaign"]}
+    {n:"Content and AI-assisted production", d:"Content pillars, campaign mockups and rapid visual exploration with hands-on review.", u:["golden-mess","social-campaign"]}
   ],
   learn: [
     {n:"Email marketing", d:"Consent, subscriber journeys and welcome emails."},
@@ -677,6 +832,16 @@ const PROJECTS = [
       {t:"Carousel (4 slides)", x:"“Four ways to spend a slow hour.” Read, sketch, plan your week, do nothing at all. Final slide: afternoon offer."},
       {t:"Story poll", x:"“What would you do with a slow hour? Read / Catch up with a friend / Work in peace.” Replies guide next week’s posts."}]},
     {h:"How I’d measure it", v:"tiles", p:"I’d set targets before launch, then review weekly. Nothing here has been run, so no results are claimed.", list:["Reach and saves: to see which ideas resonate.","Profile visits and link clicks: to see interest turning into action.","Offer redemptions at the till: to connect posts to visits."]}
+   ]},
+ { id:"golden-mess", real:true, title:"Golden Mess", sub:"Brand development & digital marketing", badge:"Founder project · In development", tint:"#F1DCC1", photo:"",
+   blurb:"My independent, personality-led lifestyle brand. I developed its positioning, creative direction and visual identity, then translated them into a responsive website concept.",
+   tags:["Brand Development","Creative Direction","Visual Identity","Digital Marketing"],
+   lead:"I’m building Golden Mess around a recognisable heroine and the humour, ambition and everyday chaos of her world. The brand’s tagline is “The mess is real. But so is the magic.”",
+   notice:"Golden Mess is my own independent brand in development. The work shown here is a selection from my portfolio, and launch outcomes have not been measured.",
+   sections:[
+    {h:"Brand and creative direction", p:"I developed a warm, editorial visual identity with Cormorant Garamond, layered neutrals and soft metallic accents. Character-led imagery and conversational copy give the brand a consistent personality across the website and creative materials."},
+    {h:"Selected website preview", v:"gm-preview", p:"The mobile homepage introduces the heroine and brand voice straight away. I used a clear headline, a short brand story and distinct next steps to make the first visit easy to navigate."},
+    {h:"Digital marketing", p:"I used audience research and search-intent exploration to inform the site’s messaging and content planning. I also translated the brand voice into short-form storytelling concepts and mapped how visitors could move from discovery to exploring the brand."}
    ]},
  { id:"zanzibar-resort", title:"Solea Zanzibar", sub:"Luxury hospitality website & marketing strategy", badge:"Independent concept project", tint:"#E9DFD0", photo:"",
    blurb:"A fictional Zanzibar retreat with an enquiry-led website concept and a campaign spanning social discovery and paid search.",
@@ -812,10 +977,10 @@ const ZUREA_PRODUCTS = [
 /* ============ Code below: only edit if you’re comfortable ============ */
 const $ = s => document.querySelector(s);
 const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
-const projectOrder = ["zurea", "zanzibar-resort", "social-campaign"];
+const projectOrder = ["golden-mess", "zurea", "zanzibar-resort", "social-campaign"];
 PROJECTS.sort((a, b) => projectOrder.indexOf(a.id) - projectOrder.indexOf(b.id));
 const byId = new Map(PROJECTS.map(p => [p.id, p]));
-const label = {"social-campaign":"Maple Moss","zurea":"ZURÉA","zanzibar-resort":"Solea Zanzibar"};
+const label = {"social-campaign":"Maple Moss","golden-mess":"Golden Mess","zurea":"ZURÉA","zanzibar-resort":"Solea Zanzibar"};
 const ARROW = '<svg viewBox="0 0 20 12" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M0 6h18M13 1l5 5-5 5"/></svg>';
 
 /* mockup pieces */
@@ -889,10 +1054,12 @@ function resortAds() {
 }
 
 const MOCK = {
+  "golden-mess": (cls) => `<img src="golden-mess-espresso${cls === "golden-mess-case" ? "-case" : ""}.jpg" width="1402" height="1122" alt="" loading="lazy" decoding="async">`,
   "social-campaign": () => `<div class="stage v-soc">${phone(0,"p1")}${phone(1,"p2")}${phone(2,"p3")}</div>`,
 
 };
 const visualDescriptions = {
+  "golden-mess": "Golden Mess, brand in development. An illustrative Champagne Atelier stationery composition with an ivory card with espresso and bronze serif lettering, a taupe card with fine gold arches, fine foil rules and layered vellum.",
   "social-campaign": "Instagram campaign mockups for The Slow Hour, featuring a flat white and open book on a window-lit café table.",
 
 };
@@ -963,8 +1130,9 @@ function cardVisual(project) {
     ${vis(project)}
   </div>`;
 }
-const card = p => `<article class="proj rv">${cardVisual(p)}<div class="info"><span class="badge">${p.badge}</span><h3><a href="#${p.id}">${p.title}</a></h3><p class="sub">${p.sub}</p><p>${p.blurb}</p><ul class="chips">${p.tags.map(t => `<li>${t}</li>`).join("")}</ul><span class="go">Read the case study</span></div></article>`;
-$("#cards").innerHTML = PROJECTS.map(card).join("");
+const card = p => `<article class="proj rv${p.id === "golden-mess" ? " golden-mess-card" : ""}">${cardVisual(p)}<div class="info"><span class="badge ${p.real ? "live" : ""}">${p.badge}</span><h3><a href="#${p.id}">${p.title}</a></h3><p class="sub">${p.sub}</p><p>${p.blurb}</p><ul class="chips">${p.tags.map(t => `<li>${t}</li>`).join("")}</ul><span class="go">Read the case study</span></div></article>`;
+$("#cards").innerHTML = PROJECTS.filter(p => !p.real).map(card).join("");
+$("#real").innerHTML = PROJECTS.filter(p => p.real).map(card).join("");
 $("#foot").textContent = "© " + new Date().getFullYear() + " " + SITE.name + " · Digital marketing & creative portfolio";
 
 /* approach steps */
@@ -982,6 +1150,7 @@ showStep(0);
 /* case study pages */
 function caseVisual(project) {
   if (project.id === "zurea") return zureaCover();
+  if (project.id === "golden-mess") return `<div class="rv">${vis(project, "golden-mess-case")}</div>`;
   if (project.id === "zanzibar-resort") return `<div class="rv">${resortVisual()}</div>`;
   const photos = casePhotos[project.id];
   if (!photos) return `<div class="rv">${vis(project)}</div>`;
@@ -1009,10 +1178,26 @@ function renderCase(c) {
       ["Aureva Zanzibar Resort spa concept", "aureva-spa.jpg", "Editorial image of the Aureva spa setting"]
     ], "zurea-identity");
     else if (v === "zurea-products") b += zureaGallery(ZUREA_PRODUCTS);
+    else if (v === "gm-preview") b += `<figure class="gm-site-excerpt"><img class="gm-stationery-crop" src="golden-mess-espresso.jpg" width="430" height="932" alt="Close-up of layered ivory and taupe stationery with fine gold rules." loading="lazy" decoding="async"><figcaption>Golden Mess stationery · detail</figcaption></figure>`;
     else b += li(s);
-    return `<section class="cs${["phones", "resort-gallery", "resort-ads", "zurea-identity", "zurea-products"].includes(v) ? " cs-gallery" : ""}"><h2>${s.h}</h2><div class="body">${b}</div></section>`;
+    return `<section class="cs${["phones", "resort-gallery", "resort-ads", "zurea-identity", "zurea-products"].includes(v) ? " cs-gallery" : ""}${v === "gm-preview" ? " cs-excerpt" : ""}"><h2>${s.h}</h2><div class="body">${b}</div></section>`;
   };
-  $("#case").innerHTML = `<div class="wrap"><a class="back" href="#projects">← Back to projects</a><br><span class="badge">${c.badge}</span><p class="eyebrow">${c.sub}</p><h1 style="margin-top:.6rem">${c.title}</h1><p class="lead">${c.lead}</p><div class="notice">${c.notice}</div>${c.liveUrl ? `<p class="zurea-live"><a class="btn" href="${c.liveUrl}">Open storefront demo</a></p>` : ""}${caseVisual(c)}${c.sections.map(sec).join("")}<div class="next"><a class="btn ghost" href="#${next.id}">Next: ${next.title} ${ARROW}</a><a class="btn" href="#projects">All projects ${ARROW}</a></div></div>`;
+  const isGoldenMess = c.id === "golden-mess";
+  const opening = isGoldenMess ? `<section class="golden-mess-teaser" aria-labelledby="golden-mess-reveal">
+    <div class="gm-teaser-copy">
+      <h2 id="golden-mess-reveal">Champagne <em>Atelier</em></h2>
+      <p>The wordmark and stationery pair an ivory base with espresso lettering, bronze and fine gold rules.</p>
+    </div>
+    ${caseVisual(c)}
+    <details class="gm-stationery">
+      <summary>Take a closer look at the stationery</summary>
+      <div class="gm-stationery-detail">
+        <img src="golden-mess-espresso.jpg" width="1402" height="1122" loading="lazy" decoding="async" alt="Golden Mess stationery with layered ivory and taupe papers and fine gold arches.">
+        <p>The thin foil lines and layered papers are an early direction for how Golden Mess might feel in print.</p>
+      </div>
+    </details>
+  </section>` : "";
+  $("#case").innerHTML = `<div class="wrap${c.id === "golden-mess" ? " golden-mess-editorial" : ""}"><a class="back" href="#projects">← Back to projects</a><br><span class="badge ${c.real ? "live" : ""}">${c.badge}</span><p class="eyebrow">${c.sub}</p><h1 style="margin-top:.6rem">${c.title}</h1>${opening}<p class="lead">${c.lead}</p><div class="notice">${c.notice}</div>${c.liveUrl ? `<p class="zurea-live"><a class="btn" href="${c.liveUrl}">Open storefront demo</a></p>` : ""}${isGoldenMess ? "" : caseVisual(c)}${c.sections.map(sec).join("")}<div class="next"><a class="btn ghost" href="#${next.id}">Next: ${next.title} ${ARROW}</a><a class="btn" href="#projects">All projects ${ARROW}</a></div></div>`;
   document.title = c.title + " | " + SITE.name;
   reveal($("#case"));
 }
