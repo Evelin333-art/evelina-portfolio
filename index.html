@@ -865,7 +865,7 @@ const PROJECTS = [
     {h:"Selected website preview", v:"gm-preview", p:"The mobile homepage introduces the heroine and brand voice straight away. I used a clear headline, a short brand story and distinct next steps to make the first visit easy to navigate."},
     {h:"Digital marketing", p:"I used audience research and search-intent exploration to inform the site’s messaging and content planning. I also translated the brand voice into short-form storytelling concepts and mapped how visitors could move from discovery to exploring the brand."}
    ]},
- { id:"finance-website-concept", featuredDemo:true, cardTitle:"Vellmont Finance | Financial Services Website Concept", title:"Vellmont Finance | Financial Services Website Concept", sub:"Property and vehicle finance", badge:"Independent concept project", tint:"#efe5d6", photo:"",
+ { id:"finance-website-concept", featuredDemo:true, cardTitle:"Vellmont Finance | Financial Services Website Concept", title:"Vellmont Finance | Financial Services Website Concept", demoUrl:"https://ejnd-finance-preview.pages.dev/", sub:"Property and vehicle finance", badge:"Independent concept project", tint:"#efe5d6", photo:"",
    blurb:"An independent financial services website concept I designed and built, pairing cinematic imagery with an interactive calculator.",
    tags:["Financial Services Positioning","Creative Direction","Interactive Web Design","Cloudflare Pages"],
    lead:"I designed and built Vellmont Finance as an independent website concept for property and vehicle finance. I wanted to see how cinematic imagery could draw visitors in and how quickly the site could help them understand the numbers. The experience moves from a cinematic first impression to a calculator visitors can try for themselves.",
@@ -1246,7 +1246,7 @@ function renderCase(c) {
       </div>
     </details>
   </section>` : "";
-  $("#case").innerHTML = `<div class="wrap${c.id === "golden-mess" ? " golden-mess-editorial" : ""}"><a class="back" href="#projects">← Back to projects</a><br><span class="badge ${c.real ? "live" : ""}">${c.badge}</span><p class="eyebrow">${c.sub}</p><h1 style="margin-top:.6rem">${c.title}</h1>${opening}${c.featuredDemo ? caseVisual(c) : ""}<p class="lead">${c.lead}</p><div class="notice">${c.notice}</div>${c.liveUrl ? `<p class="zurea-live"><a class="btn" href="${c.liveUrl}">Open storefront demo</a></p>` : ""}${isGoldenMess || c.featuredDemo ? "" : caseVisual(c)}${c.sections.map(sec).join("")}<div class="next"><a class="btn ghost" href="#${next.id}">Next: ${next.title} ${ARROW}</a><a class="btn" href="#projects">All projects ${ARROW}</a></div></div>`;
+  $("#case").innerHTML = `<div class="wrap${c.id === "golden-mess" ? " golden-mess-editorial" : ""}"><a class="back" href="#projects">← Back to projects</a><br><span class="badge ${c.real ? "live" : ""}">${c.badge}</span><p class="eyebrow">${c.sub}</p><h1 style="margin-top:.6rem">${c.title}</h1>${opening}${c.featuredDemo ? caseVisual(c) : ""}<p class="lead">${c.lead}</p><div class="notice">${c.notice}</div>${c.liveUrl ? `<p class="zurea-live"><a class="btn" href="${c.liveUrl}">Open storefront demo</a></p>` : ""}${c.demoUrl ? `<p class="zurea-live"><a class="btn" href="${c.demoUrl}">View live demo</a></p>` : ""}${isGoldenMess || c.featuredDemo ? "" : caseVisual(c)}${c.sections.map(sec).join("")}<div class="next"><a class="btn ghost" href="#${next.id}">Next: ${next.title} ${ARROW}</a><a class="btn" href="#projects">All projects ${ARROW}</a></div></div>`;
   document.title = c.title + " | " + SITE.name;
   reveal($("#case"));
 }
