@@ -679,6 +679,17 @@ footer{padding-block:1.25rem}
   .q .wrap{grid-template-columns:minmax(0,1fr) auto}
 }
 
+
+/* Independent finance case study */
+.finance-feature{margin-top:2rem}
+.finance-cover{margin:0}
+.finance-flow{box-sizing:border-box;min-height:230px;background:#efe5d6;color:var(--ink);display:grid;align-content:center;gap:1.15rem;padding:clamp(1rem,4vw,2.5rem);border:1px solid var(--line)}
+.finance-flow strong{display:block;font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(1.55rem,3.5vw,2.8rem);line-height:1.05;font-weight:600}
+.finance-flow ol{display:flex;flex-wrap:wrap;gap:.45rem;margin:0;padding:0;list-style:none}
+.finance-flow li{border:1px solid #947d66;padding:.28rem .55rem;font-size:.74rem}
+.finance-cover figcaption{margin-top:.55rem;color:var(--mute);font-size:.85rem}
+.finance-card .finance-cover{margin:0}
+.finance-card .finance-flow{height:100%;border:0}
 </style>
 </head>
 <body>
@@ -743,8 +754,8 @@ footer{padding-block:1.25rem}
   <section id="projects"><div class="wrap">
     <p class="eyebrow">Selected work</p>
     <h2>My <em>projects</em></h2>
-    <p class="lede">An independent brand in development and three fictional concepts spanning skincare e-commerce, hospitality and café marketing.</p>
-    <div class="featured"><div class="sub-h"><h3>Independent brand</h3></div><div id="real"></div></div>
+    <p class="lede">An independent brand in development, a property and vehicle finance website concept, and three fictional concepts across skincare e-commerce, hospitality and café marketing.</p>
+    <div class="featured"><div class="sub-h"><h3>Independent brand</h3></div><div id="real"></div><div class="finance-feature"><div class="sub-h"><h3>Independent website concept</h3></div><div id="finance-feature"></div></div></div>
     <div class="concepts"><div class="sub-h"><h3>Fictional concepts</h3></div><div class="list" id="cards"></div></div>
   </div></section>
 
@@ -795,10 +806,12 @@ const SITE = {
   ],
   quote: "Start with what people need. <em>Make it worth their attention.</em>",
   done: [
-    {n:"Brand development and creative direction", d:"Positioning, tone of voice, visual identity and art direction.", u:["golden-mess","zurea","zanzibar-resort"]},
-    {n:"Website design and development", d:"Responsive page design, product discovery and enquiry journeys.", u:["golden-mess","zurea","zanzibar-resort"]},
+    {n:"Brand positioning and creative direction", d:"Audience-led positioning, tone of voice, visual identity and art direction across lifestyle brands and a financial services concept.", u:["golden-mess","zurea","zanzibar-resort","finance-website-concept"]},
+    {n:"Responsive website design and development", d:"Desktop and mobile layouts, enquiry journeys, keyboard navigation and reduced-motion support.", u:["golden-mess","zurea","zanzibar-resort","finance-website-concept"]},
+    {n:"Interactive web experiences", d:"Depth-mapped imagery in Three.js and WebGL, scroll-led storytelling and JavaScript calculators.", u:["finance-website-concept"]},
+    {n:"Website hosting and release testing", d:"Deploying a static preview on Cloudflare Pages, configuring search-indexing controls and checking the published build.", u:["finance-website-concept"]},
     {n:"Digital marketing strategy", d:"Audience research, search intent, channel planning and measurement design.", u:["social-campaign","zanzibar-resort"]},
-    {n:"Content and AI-assisted production", d:"Content pillars, campaign mockups and rapid visual exploration with hands-on review.", u:["golden-mess","social-campaign"]}
+    {n:"Content and AI-assisted production", d:"Content planning, visual exploration and AI-assisted prototyping, with hands-on review of imagery, code and interactions.", u:["golden-mess","social-campaign","finance-website-concept"]}
   ],
   learn: [
     {n:"Email marketing", d:"Consent, subscriber journeys and welcome emails."},
@@ -842,6 +855,18 @@ const PROJECTS = [
     {h:"Brand and creative direction", p:"I developed a warm, editorial visual identity with Cormorant Garamond, layered neutrals and soft metallic accents. Character-led imagery and conversational copy give the brand a consistent personality across the website and creative materials."},
     {h:"Selected website preview", v:"gm-preview", p:"The mobile homepage introduces the heroine and brand voice straight away. I used a clear headline, a short brand story and distinct next steps to make the first visit easy to navigate."},
     {h:"Digital marketing", p:"I used audience research and search-intent exploration to inform the site’s messaging and content planning. I also translated the brand voice into short-form storytelling concepts and mapped how visitors could move from discovery to exploring the brand."}
+   ]},
+ { id:"finance-website-concept", featuredDemo:true, cardTitle:"Finance Website Concept", title:"Finance Website Concept", sub:"Property and vehicle finance", badge:"Independent concept project", tint:"#efe5d6", photo:"",
+   blurb:"A premium website concept that pairs cinematic photographic depth with a clear route to an interactive finance calculator.",
+   tags:["Financial Services Positioning","Creative Direction","Interactive Web Design","Cloudflare Pages"],
+   lead:"I developed this concept to explore how a property and vehicle finance brand could feel premium while making the numbers easier to understand. The experience moves from a cinematic first impression to a calculator visitors can try for themselves.",
+   notice:"Independently developed portfolio concept. The calculator uses example figures, and the contact flow is a demonstration.",
+   sections:[
+    {h:"Brand positioning and creative direction", p:"I used architectural and automotive photography-style visuals, editorial serif typography and a restrained colour palette to give the two finance categories a coherent identity. The page leads visitors from the property and vehicle stories to a practical next step."},
+    {h:"Cinematic depth and interactive scrolling", p:"I tested model-led and image-led approaches before choosing two photographic compositions paired with grayscale depth maps. Three.js and WebGL render the layers at different distances. Visitor-paced scrolling blends 12 composed views, while pointer movement or drag adds a limited shift in perspective."},
+    {h:"An illustrative finance calculator", p:"Visitors can switch between property and car modes, then adjust price, deposit, term and an example annual rate. Car mode offers an optional final payment. The calculator updates the estimated monthly payment, interest and total repayable as the inputs change."},
+    {h:"Desktop and mobile experience", p:"On desktop, the scene frames the architecture alongside the opening copy. On mobile, the image sits higher, the navigation collapses and the controls remain readable in portrait. The prototype also responds to the operating system’s reduced-motion preference."},
+    {h:"AI-assisted development and deployment", p:"I set the creative direction and used AI-assisted tools to explore imagery and prototype the front-end. I reviewed the output, refined the interactions and tested the calculator and layouts in Chrome. The static demonstration was deployed to Cloudflare Pages with controls to discourage search indexing."}
    ]},
  { id:"zanzibar-resort", title:"Solea Zanzibar", sub:"Luxury hospitality website & marketing strategy", badge:"Independent concept project", tint:"#E9DFD0", photo:"",
    blurb:"A fictional Zanzibar retreat with an enquiry-led website concept and a campaign spanning social discovery and paid search.",
@@ -977,10 +1002,10 @@ const ZUREA_PRODUCTS = [
 /* ============ Code below: only edit if you’re comfortable ============ */
 const $ = s => document.querySelector(s);
 const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
-const projectOrder = ["golden-mess", "zurea", "zanzibar-resort", "social-campaign"];
+const projectOrder = ["golden-mess", "finance-website-concept", "zurea", "zanzibar-resort", "social-campaign"];
 PROJECTS.sort((a, b) => projectOrder.indexOf(a.id) - projectOrder.indexOf(b.id));
 const byId = new Map(PROJECTS.map(p => [p.id, p]));
-const label = {"social-campaign":"Maple Moss","golden-mess":"Golden Mess","zurea":"ZURÉA","zanzibar-resort":"Solea Zanzibar"};
+const label = {"social-campaign":"Maple Moss","golden-mess":"Golden Mess","finance-website-concept":"Finance Website Concept","zurea":"ZURÉA","zanzibar-resort":"Solea Zanzibar"};
 const ARROW = '<svg viewBox="0 0 20 12" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M0 6h18M13 1l5 5-5 5"/></svg>';
 
 /* mockup pieces */
@@ -1119,7 +1144,11 @@ function zureaGallery(items, classes = "") {
     <figure><img src="${file}" alt="${alt}" loading="lazy" decoding="async"><figcaption>${caption}</figcaption></figure>
   `).join("")}</div>`;
 }
+function financeVisual() {
+  return `<div class="finance-flow"><strong>Explore property and vehicle finance</strong><ol><li>Choose a route</li><li>Adjust example figures</li><li>Review the estimate</li></ol></div>`;
+}
 function cardVisual(project) {
+  if (project.id === "finance-website-concept") return `<div class="finance-cover" aria-hidden="true">${financeVisual()}</div>`;
   if (project.id === "zurea") return zureaCover(true);
   if (project.id === "zanzibar-resort") return resortVisual(true);
   const photos = casePhotos[project.id];
@@ -1130,9 +1159,10 @@ function cardVisual(project) {
     ${vis(project)}
   </div>`;
 }
-const card = p => `<article class="proj rv${p.id === "golden-mess" ? " golden-mess-card" : ""}">${cardVisual(p)}<div class="info"><span class="badge ${p.real ? "live" : ""}">${p.badge}</span><h3><a href="#${p.id}">${p.title}</a></h3><p class="sub">${p.sub}</p><p>${p.blurb}</p><ul class="chips">${p.tags.map(t => `<li>${t}</li>`).join("")}</ul><span class="go">Read the case study</span></div></article>`;
-$("#cards").innerHTML = PROJECTS.filter(p => !p.real).map(card).join("");
+const card = p => `<article class="proj rv${p.id === "golden-mess" ? " golden-mess-card" : p.featuredDemo ? " finance-card" : ""}">${cardVisual(p)}<div class="info"><span class="badge ${p.real ? "live" : ""}">${p.badge}</span><h3><a href="#${p.id}">${p.cardTitle || p.title}</a></h3><p class="sub">${p.sub}</p><p>${p.blurb}</p><ul class="chips">${p.tags.map(t => `<li>${t}</li>`).join("")}</ul><span class="go">Read the case study</span></div></article>`;
+$("#cards").innerHTML = PROJECTS.filter(p => !p.real && !p.featuredDemo).map(card).join("");
 $("#real").innerHTML = PROJECTS.filter(p => p.real).map(card).join("");
+$("#finance-feature").innerHTML = PROJECTS.filter(p => p.featuredDemo).map(card).join("");
 $("#foot").textContent = "© " + new Date().getFullYear() + " " + SITE.name + " · Digital marketing & creative portfolio";
 
 /* approach steps */
@@ -1149,6 +1179,7 @@ showStep(0);
 
 /* case study pages */
 function caseVisual(project) {
+  if (project.id === "finance-website-concept") return `<figure class="finance-cover">${financeVisual()}<figcaption>Illustrative visitor journey</figcaption></figure>`;
   if (project.id === "zurea") return zureaCover();
   if (project.id === "golden-mess") return `<div class="rv">${vis(project, "golden-mess-case")}</div>`;
   if (project.id === "zanzibar-resort") return `<div class="rv">${resortVisual()}</div>`;
@@ -1162,7 +1193,8 @@ function caseVisual(project) {
 }
 
 function renderCase(c) {
-  const next = PROJECTS[(PROJECTS.indexOf(c) + 1) % PROJECTS.length];
+  const caseOrder = c.featuredDemo ? PROJECTS : PROJECTS.filter(project => !project.featuredDemo);
+  const next = caseOrder[(caseOrder.indexOf(c) + 1) % caseOrder.length];
   const li = s => s.list ? `<ul class="pl">${s.list.map(x => `<li>${x}</li>`).join("")}</ul>` : "";
   const sec = s => {
     const v = s.v || "";
