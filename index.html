@@ -683,13 +683,22 @@ footer{padding-block:1.25rem}
 /* Independent finance case study */
 .finance-feature{margin-top:2rem}
 .finance-cover{margin:0}
-.finance-flow{box-sizing:border-box;min-height:230px;background:#efe5d6;color:var(--ink);display:grid;align-content:center;gap:1.15rem;padding:clamp(1rem,4vw,2.5rem);border:1px solid var(--line)}
-.finance-flow strong{display:block;font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(1.55rem,3.5vw,2.8rem);line-height:1.05;font-weight:600}
-.finance-flow ol{display:flex;flex-wrap:wrap;gap:.45rem;margin:0;padding:0;list-style:none}
-.finance-flow li{border:1px solid #947d66;padding:.28rem .55rem;font-size:.74rem}
-.finance-cover figcaption{margin-top:.55rem;color:var(--mute);font-size:.85rem}
-.finance-card .finance-cover{margin:0}
-.finance-card .finance-flow{height:100%;border:0}
+.finance-cover img,.finance-evidence img,.finance-demo video{display:block;width:100%;height:auto}
+.finance-card .finance-cover{height:100%;min-height:0}
+.finance-card .finance-cover img{height:100%;aspect-ratio:16/10;object-fit:cover;object-position:51% 46%}
+#case h1+.finance-cover{margin-top:1.15rem}
+.finance-cover figcaption,.finance-evidence figcaption,.finance-demo figcaption{margin-top:.55rem;color:var(--mute);font-size:.85rem}
+.finance-evidence{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.43fr);gap:clamp(1rem,3vw,2rem);align-items:start;margin-top:1.25rem}
+.finance-evidence figure,.finance-demo{margin:0}
+.finance-desktop{display:grid;gap:1.35rem}
+.finance-evidence .finance-phone{width:100%;max-width:335px;justify-self:center}
+.finance-phone img{border:1px solid var(--line);border-radius:.65rem}
+.finance-demo{margin-top:1.1rem}
+.finance-demo video{aspect-ratio:16/10;background:#101b30}
+@media(max-width:550px){
+  .finance-evidence{grid-template-columns:1fr}
+  .finance-evidence .finance-phone{width:76%;justify-self:start}
+}
 </style>
 </head>
 <body>
@@ -864,8 +873,10 @@ const PROJECTS = [
    sections:[
     {h:"Brand positioning and creative direction", p:"I used architectural and automotive photography-style visuals, editorial serif typography and a restrained colour palette to give the two finance categories a coherent identity. The page leads visitors from the property and vehicle stories to a practical next step."},
     {h:"Cinematic depth and interactive scrolling", p:"I tested model-led and image-led approaches before choosing two photographic compositions paired with grayscale depth maps. Three.js and WebGL render the layers at different distances. Visitor-paced scrolling blends 12 composed views, while pointer movement or drag adds a limited shift in perspective."},
+    {h:"The working experience", v:"finance-evidence", p:"The captures show the property and vehicle scenes, the calculator in car mode, and the opening at phone width."},
     {h:"An illustrative finance calculator", p:"Visitors can switch between property and car modes, then adjust price, deposit, term and an example annual rate. Car mode offers an optional final payment. The calculator updates the estimated monthly payment, interest and total repayable as the inputs change."},
     {h:"Desktop and mobile experience", p:"On desktop, the scene frames the architecture alongside the opening copy. On mobile, the image sits higher, the navigation collapses and the controls remain readable in portrait. The prototype also responds to the operating system’s reduced-motion preference."},
+    {h:"Short walkthrough", v:"finance-demo", p:"See the camera respond to the pointer, then watch the example monthly estimate update as the deposit changes."},
     {h:"AI-assisted development and deployment", p:"I set the creative direction and used AI-assisted tools to explore imagery and prototype the front-end. I reviewed the output, refined the interactions and tested the calculator and layouts in Chrome. The static demonstration was deployed to Cloudflare Pages with controls to discourage search indexing."}
    ]},
  { id:"zanzibar-resort", title:"Solea Zanzibar", sub:"Luxury hospitality website & marketing strategy", badge:"Independent concept project", tint:"#E9DFD0", photo:"",
@@ -1144,11 +1155,8 @@ function zureaGallery(items, classes = "") {
     <figure><img src="${file}" alt="${alt}" loading="lazy" decoding="async"><figcaption>${caption}</figcaption></figure>
   `).join("")}</div>`;
 }
-function financeVisual() {
-  return `<div class="finance-flow"><strong>Explore property and vehicle finance</strong><ol><li>Choose a route</li><li>Adjust example figures</li><li>Review the estimate</li></ol></div>`;
-}
 function cardVisual(project) {
-  if (project.id === "finance-website-concept") return `<div class="finance-cover" aria-hidden="true">${financeVisual()}</div>`;
+  if (project.id === "finance-website-concept") return `<div class="vis finance-cover"><img src="images/finance-concept/opening.jpg" width="1600" height="1000" loading="lazy" decoding="async" alt="An illuminated residence and reflecting pool in the finance website concept."></div>`;
   if (project.id === "zurea") return zureaCover(true);
   if (project.id === "zanzibar-resort") return resortVisual(true);
   const photos = casePhotos[project.id];
@@ -1179,7 +1187,7 @@ showStep(0);
 
 /* case study pages */
 function caseVisual(project) {
-  if (project.id === "finance-website-concept") return `<figure class="finance-cover">${financeVisual()}<figcaption>Illustrative visitor journey</figcaption></figure>`;
+  if (project.id === "finance-website-concept") return `<figure class="finance-cover"><img src="images/finance-concept/opening.jpg" width="1600" height="1000" decoding="async" alt="Desktop opening with an illuminated residence, full-width architectural imagery and property and car finance shortcuts."><figcaption>Desktop opening · original website capture with identifying branding removed</figcaption></figure>`;
   if (project.id === "zurea") return zureaCover();
   if (project.id === "golden-mess") return `<div class="rv">${vis(project, "golden-mess-case")}</div>`;
   if (project.id === "zanzibar-resort") return `<div class="rv">${resortVisual()}</div>`;
@@ -1202,6 +1210,15 @@ function renderCase(c) {
     if (v === "tiles") b += `<div class="tiles">${s.list.map(x => { const k = x.indexOf(": "); const head = k > 0 && k < 40 ? `<b>${x.slice(0, k)}</b>${x.slice(k + 2)}` : x; return `<div class="tile">${head}</div>`; }).join("")}</div>`;
     else if (v === "phones") b += `<div class="phones">${s.cards.map((k, i) => `<figure class="pf rv"><div class="pbox" ${i === 0 ? 'role="img" aria-label="The Slow Hour Instagram mockup with a flat white beside an open book on a window-lit oak café table."' : 'aria-hidden="true"'} style="--t1:${c.tint}"><div class="stage">${phone(i)}</div></div><figcaption><b>${k.t}</b>${k.x}</figcaption></figure>`).join("")}</div>`;
     else if (v === "pal") b += `<div class="pal">${c.pal.map(([n, h]) => `<div><i style="background:${h}"></i><span>${n}<em>${h}</em></span></div>`).join("")}</div>`;
+    else if (v === "finance-evidence") b += `<div class="finance-evidence">
+      <div class="finance-desktop">
+        <figure><img src="images/finance-concept/property.jpg" width="1600" height="1000" loading="lazy" decoding="async" alt="Property finance section beside a close view of the residence at night."><figcaption>Property finance · scroll-led architectural detail</figcaption></figure>
+        <figure><img src="images/finance-concept/vehicle.jpg" width="1600" height="1000" loading="lazy" decoding="async" alt="Vehicle finance tabs layered over an automotive close-up."><figcaption>Vehicle finance · interactive finance options</figcaption></figure>
+        <figure><img src="images/finance-concept/calculator.jpg" width="1600" height="1000" loading="lazy" decoding="async" alt="Calculator showing finance inputs and an illustrative monthly estimate."><figcaption>Finance calculator · live calculation with example figures</figcaption></figure>
+      </div>
+      <figure class="finance-phone"><img src="images/finance-concept/mobile.jpg" width="780" height="1688" loading="lazy" decoding="async" alt="Phone opening with portrait framing, stacked text and a compact navigation menu."><figcaption>Mobile opening · 390 × 844 viewport</figcaption></figure>
+    </div>`;
+    else if (v === "finance-demo") b += `<figure class="finance-demo"><video controls playsinline preload="none" poster="images/finance-concept/opening.jpg" aria-label="Silent demonstration of photographic depth and the working finance calculator"><source src="images/finance-concept/walkthrough.mp4" type="video/mp4"> <a href="images/finance-concept/walkthrough.mp4">Open the short walkthrough</a></video><figcaption>Silent recording of the working website. Calculator figures are illustrative.</figcaption></figure>`;
     else if (v === "resort-gallery") b += resortGallery();
     else if (v === "resort-ads") b += resortAds();
     else if (v === "zurea-identity") b += zureaGallery([
@@ -1212,7 +1229,7 @@ function renderCase(c) {
     else if (v === "zurea-products") b += zureaGallery(ZUREA_PRODUCTS);
     else if (v === "gm-preview") b += `<figure class="gm-site-excerpt"><img class="gm-stationery-crop" src="golden-mess-espresso.jpg" width="430" height="932" alt="Close-up of layered ivory and taupe stationery with fine gold rules." loading="lazy" decoding="async"><figcaption>Golden Mess stationery · detail</figcaption></figure>`;
     else b += li(s);
-    return `<section class="cs${["phones", "resort-gallery", "resort-ads", "zurea-identity", "zurea-products"].includes(v) ? " cs-gallery" : ""}${v === "gm-preview" ? " cs-excerpt" : ""}"><h2>${s.h}</h2><div class="body">${b}</div></section>`;
+    return `<section class="cs${["phones", "resort-gallery", "resort-ads", "zurea-identity", "zurea-products", "finance-evidence", "finance-demo"].includes(v) ? " cs-gallery" : ""}${v === "gm-preview" ? " cs-excerpt" : ""}"><h2>${s.h}</h2><div class="body">${b}</div></section>`;
   };
   const isGoldenMess = c.id === "golden-mess";
   const opening = isGoldenMess ? `<section class="golden-mess-teaser" aria-labelledby="golden-mess-reveal">
@@ -1229,7 +1246,7 @@ function renderCase(c) {
       </div>
     </details>
   </section>` : "";
-  $("#case").innerHTML = `<div class="wrap${c.id === "golden-mess" ? " golden-mess-editorial" : ""}"><a class="back" href="#projects">← Back to projects</a><br><span class="badge ${c.real ? "live" : ""}">${c.badge}</span><p class="eyebrow">${c.sub}</p><h1 style="margin-top:.6rem">${c.title}</h1>${opening}<p class="lead">${c.lead}</p><div class="notice">${c.notice}</div>${c.liveUrl ? `<p class="zurea-live"><a class="btn" href="${c.liveUrl}">Open storefront demo</a></p>` : ""}${isGoldenMess ? "" : caseVisual(c)}${c.sections.map(sec).join("")}<div class="next"><a class="btn ghost" href="#${next.id}">Next: ${next.title} ${ARROW}</a><a class="btn" href="#projects">All projects ${ARROW}</a></div></div>`;
+  $("#case").innerHTML = `<div class="wrap${c.id === "golden-mess" ? " golden-mess-editorial" : ""}"><a class="back" href="#projects">← Back to projects</a><br><span class="badge ${c.real ? "live" : ""}">${c.badge}</span><p class="eyebrow">${c.sub}</p><h1 style="margin-top:.6rem">${c.title}</h1>${opening}${c.featuredDemo ? caseVisual(c) : ""}<p class="lead">${c.lead}</p><div class="notice">${c.notice}</div>${c.liveUrl ? `<p class="zurea-live"><a class="btn" href="${c.liveUrl}">Open storefront demo</a></p>` : ""}${isGoldenMess || c.featuredDemo ? "" : caseVisual(c)}${c.sections.map(sec).join("")}<div class="next"><a class="btn ghost" href="#${next.id}">Next: ${next.title} ${ARROW}</a><a class="btn" href="#projects">All projects ${ARROW}</a></div></div>`;
   document.title = c.title + " | " + SITE.name;
   reveal($("#case"));
 }
